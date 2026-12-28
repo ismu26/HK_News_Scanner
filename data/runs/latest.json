@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-25T02:45:53.725226+00:00",
-  "window_hours": 36,
-  "window_start": "2026-12-23T14:45:53.725226+00:00",
+  "generated_at": "2026-12-28T02:22:41.847389+00:00",
+  "window_hours": 84,
+  "window_start": "2026-12-24T14:22:41.847389+00:00",
   "stats": {
     "requests": 70,
-    "raw": 364,
-    "after_dedupe": 206,
-    "kept": 129,
+    "raw": 320,
+    "after_dedupe": 167,
+    "kept": 100,
     "unverified": 5,
-    "dropped": 68,
-    "page_fetches": 146
+    "dropped": 60,
+    "page_fetches": 148
   },
   "candidates": [
     {
-      "title": "Asia's tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+      "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
       "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
-      "google_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdm01WGl0UTdTdDMxTTZ6NVhnRDdieFlENi0xR2hrS0llS1VybVdvaTl3VHBhbUNkSE5SN0dtZDQxTVhtMkVDOGE5UmRqVlU5NHg3QTRfOEttSnRndW5rZWVjenJraVZZcXhhY3V3bWVGNHRtRjZTMzY2RHNlVWVzdUtZWXh1eEJlc1A3MXRKQQ?oc=5",
+      "google_url": "",
       "source": "The Block",
       "found_by": [
         "google_firm",
@@ -25,6 +25,7 @@
       "queries": [
         "\"real-world assets\" tokenization Asia",
         "BlackRock",
+        "Franklin Templeton",
         "HSBC"
       ],
       "published": "2026-12-25T02:01:02+00:00",
@@ -33,23 +34,28 @@
         "jsonld": "2026-12-25T02:01:02+00:00",
         "meta": "2026-12-25T02:00:00+00:00",
         "visible": "2026-12-24T00:00:00+00:00",
-        "rss": "2026-12-25T02:01:00+00:00",
+        "rss": "2026-12-25T02:01:02+00:00",
         "url": "2026-12-24T00:00:00+00:00"
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 0.7,
+      "age_hours": 72.4,
       "snippet": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
-      "prescore": 14,
+      "prescore": 15,
       "prescore_reasons": [
         "funds_and_debt: tokenized money market fund, tokenized bond, real-world asset",
         "money_and_settlement: tokenized deposit",
         "generic_tokenization: tokeniz, tokenis",
-        "watched firms: Franklin Templeton, HSBC, Standard Chartered, Ant",
+        "watched firms: Franklin Templeton, BlackRock, HSBC, Standard Chartered, Ant",
         "geography: Hong Kong, HKMA, Singapore"
       ],
       "status": "kept",
       "also_covered_by": [
+        {
+          "source": "The Block",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdm01WGl0UTdTdDMxTTZ6NVhnRDdieFlENi0xR2hrS0llS1VybVdvaTl3VHBhbUNkSE5SN0dtZDQxTVhtMkVDOGE5UmRqVlU5NHg3QTRfOEttSnRndW5rZWVjenJraVZZcXhhY3V3bWVGNHRtRjZTMzY2RHNlVWVzdUtZWXh1eEJlc1A3MXRKQQ?oc=5",
+          "title": "Asia's tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way"
+        },
         {
           "source": "Traders Union",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRTdFRUVZYVlfVWhnRHNjdHdqZUJTN2taWHluZmVFS0s4VVdiUVdSbktJNS10bXZ3YTNydVlTbzY1M29zNjNFalJNZWh4SWV4RDJBeVlpR3djWTgyY3B1RW9fOU50dFJyYlhnX2dWN2JvSjBaUmJ3ejBuV0RGYXNBOWdrVU9UVXNwb1pXc0xLTTRoM25WV3dJLXEzbFhqeElERWo0ZVNQWjFCUQ?oc=5",
@@ -58,180 +64,175 @@
       ]
     },
     {
-      "title": "Stellar Real World Assets Grow",
-      "url": "https://appdevelopermagazine.com/stellar-real-world-assets-grow/",
-      "google_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EeERPWW5Pdmt5SWM3ZGV6ZWRHNktHVF9Sb0JaMXRHTm1YaGRUZl9sRW9vZGdsU0Q3SFRzTktSaG5hWEJPLThYQ29JUEN0MGllZW56RXNENkZhRVRlS3F3aHptaFpoeVBJQVlJS3loQjRfdw?oc=5",
-      "source": "App Developer Magazine",
-      "found_by": [
-        "google_firm",
-        "google_keywords"
-      ],
-      "queries": [
-        "\"tokenized fund\" OR \"tokenised fund\" OR \"onchain fund\" OR \"tokenized money market\"",
-        "Franklin Templeton",
-        "Stellar",
-        "Stellar Development Foundation"
-      ],
-      "published": "2026-12-24T12:30:49+00:00",
-      "date_method": "jsonld",
-      "dates_found": {
-        "jsonld": "2026-12-24T12:30:49+00:00",
-        "meta": "2026-12-24T12:30:49+00:00",
-        "visible": "2026-12-24T00:00:00+00:00",
-        "rss": "2026-12-24T12:30:49+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 14.3,
-      "snippet": "Stellar Real World Assets Grow App Developer Magazine",
-      "prescore": 13,
-      "prescore_reasons": [
-        "funds_and_debt: tokenized fund, real-world asset, real world asset",
-        "generic_tokenization: tokeniz, tokenis",
-        "watched firms: Marketnode, Stellar Development Foundation, Centrifuge, Janus Henderson, Franklin Templeton",
-        "geography: Singapore"
-      ],
-      "status": "kept",
-      "also_covered_by": []
-    },
-    {
-      "title": "Sharplink CEO Joseph Chalom on CoinDesk- Institutional Demand for Tokenization",
-      "url": "https://finance.yahoo.com/video/sharplink-ceo-joseph-chalom-coindesk-164618350.html",
-      "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVEFwcThXNGRtcUpmcEdRb0hnRW1LU19vTXJZN0V5cVpPOTczYlpJdkd3Q1hpMmQ3RmZEa1A2emxJRnotWjU4VEZUWHo0UkhrOHZiN09yMjZFMWVKRnNqSEhRTXBNY3JTUXFrN1lNdEhkeXB4RnFYaXE0SkVMVEFnWENKalRPWXBNZ0kw?oc=5",
-      "source": "Yahoo Finance",
+      "title": "Buying and Selling Gold from 1 Gram at a Singapore Bank: Asia’s Bonds Are Also Moving to Blockchain",
+      "url": "https://koinbulteni.com/en/buying-and-selling-gold-from-1-gram-at-a-singapore-bank-asias-bonds-are-also-moving-to-blockchain-296276.html",
+      "google_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRjd1d3FDLVpOdVRtNTNLRm5SX1lMUlJGWkNYbUtZUVlFSC0yMnl6bzNFQlR0Q3JnNTZpWkE5YzI1bThINEJzMVJXdUxzMzNTdDJPX19GNG1jQzEtNDNUcVB4WVlrNzVDZ05SeWljX2ZQNGh0eUhPYmxVQ1ZidmptVjRPQmRDRWN5alNyVlVCbjVUN1gxN0FUZ1BWM25hcnhhRmJURTduZUhlYkxKUkxpOUw2d25MTmhRUTdiVUVROFFVcUlsVTJTdkFBWm15dmZ2MGc?oc=5",
+      "source": "Koin Bülteni",
       "found_by": [
         "google_firm"
       ],
       "queries": [
         "Franklin Templeton"
       ],
-      "published": "2026-12-23T16:46:18+00:00",
+      "published": "2026-12-25T02:09:43+00:00",
       "date_method": "jsonld",
       "dates_found": {
-        "jsonld": "2026-12-23T16:46:18+00:00",
-        "meta": "2026-12-23T16:46:18+00:00",
-        "visible": "2026-12-23T00:00:00+00:00",
-        "rss": "2026-12-23T16:46:18+00:00"
+        "jsonld": "2026-12-25T02:09:43+00:00",
+        "meta": "2026-12-25T02:09:43+00:00",
+        "visible": "2026-12-25T00:00:00+00:00",
+        "rss": "2026-12-25T02:09:43+00:00"
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 34.0,
-      "snippet": "Sharplink CEO Joseph Chalom on CoinDesk- Institutional Demand for Tokenization Yahoo Finance",
-      "prescore": 11,
+      "age_hours": 72.2,
+      "snippet": "Buying and Selling Gold from 1 Gram at a Singapore Bank: Asia’s Bonds Are Also Moving to Blockchain Koin Bülteni",
+      "prescore": 14,
       "prescore_reasons": [
-        "funds_and_debt: tokenized fund",
+        "funds_and_debt: tokenized money market fund, tokenized bond, real-world asset",
+        "money_and_settlement: tokenized deposit",
         "generic_tokenization: tokeniz, tokenis",
-        "watched firms: Franklin Templeton, BlackRock, Ant",
-        "geography: Asia"
+        "watched firms: Franklin Templeton, BlackRock, HSBC, Standard Chartered, Ant",
+        "geography: Hong Kong, HKMA, Singapore",
+        "forecast: forecast"
       ],
       "status": "kept",
       "also_covered_by": []
     },
     {
-      "title": "Asia's crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
-      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
-      "google_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUjNlWFBxbDUzdmh5T0loZFM4RDBBZDdhMFJ3bTBvRzlWNjN2TTAxX0tLdHpzNUxXOHNrM2tUajFTTW5saXRfamVIUVppZEd3cWRmdUpiZUE5LXR4ejRhcDRwNHotQUJyZHhsV2labC1JYUNzYWJyT1g0ZlZpVVVHdWJRemJ0dXdpdEJVRlBMSk9wRFVTa29JYWZOQy1LNko1Z2RRZnFTX0VKSDJSTFlvMXlGZ1ZYZERkSnNTU05YTXpobUNZMVZTNU1lRWtMbjJ0S29PTHduVm93U1pDN0tBYnVqQlhLdw?oc=5",
-      "source": "The Block",
+      "title": "Four Cities, One Countdown: Quantum Deadlines, Tokenised Deposits and AI Agents That Can Topple a Bank",
+      "url": "https://www.financexmagazine.com/post/quantum-safe-banking-tokenised-deposits-and-ai-bank-runs",
+      "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZHdwVklpVmZPZnczanA1VEtzRlk5WHp2YVBtYUZ6dkE1T21fYTFzSGcwc3lxektrTkdxNkdzeTFUaUlLTUpjZkVtbi1qQzJWUU1mUURtLWYzVGFQTjlBZTZmRlNXdTRXSTMzOHhoQmdWMkY3ZmRQenZIZFlwRC00T0pNSm9WQjBOUE1xZkdwQWZtNHpFYUIyWmdn?oc=5",
+      "source": "FinanceX Magazine",
       "found_by": [
-        "google_firm"
-      ],
-      "queries": [
-        "Anchorpoint",
-        "HSBC"
-      ],
-      "published": "2026-12-24T14:01:02+00:00",
-      "date_method": "jsonld",
-      "dates_found": {
-        "jsonld": "2026-12-24T14:01:02+00:00",
-        "meta": "2026-12-24T14:00:00+00:00",
-        "visible": "2026-12-24T00:00:00+00:00",
-        "rss": "2026-12-24T14:01:00+00:00",
-        "url": "2026-12-24T00:00:00+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 12.7,
-      "snippet": "Asia's crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage The Block",
-      "prescore": 10,
-      "prescore_reasons": [
-        "money_and_settlement: stablecoin license, stablecoin issuer, HKDAP",
-        "generic_tokenization: tokeniz, tokenis",
-        "watched firms: Anchorpoint, HSBC, Standard Chartered",
-        "geography: Hong Kong, Singapore, APAC"
-      ],
-      "status": "kept",
-      "also_covered_by": []
-    },
-    {
-      "title": "Deutsche Asset Management Prepares Tokenized Euro Money Market Fund With State Street After Luxembourg Approval",
-      "url": "https://hedgeco.net/news/12/2026/deutsche-asset-management-prepares-tokenized-euro-money-market-fund-with-state-street-after-luxembourg-approval.html",
-      "google_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOEdiZG5iSjQ1UXRFTmY4eHg4dVhNU29mNE9VR2h4bXFBaDMyQzVnMEJqams0enRiUno2TEdiTDl4X3ZPTUl1eldQRnhEbVpWbVltVnBOclVERXI5WTNnZFRHRG96ZmkzMTdLQUo4SEdJdk9xMEFSZ2UtVkhGc2ZFYUVxYnlTSG93T2RBbGtmZ3dpdlQ0NE9HRVgzQWdPVVhIcVdvc3lUOXpVNW1md1dlUmx6WmVabTdScXdCSEtySlpkYWNfd2RNanZFM3lGcl9Mb1VHSWZ3TnJjbVpSclJWWU80WQ?oc=5",
-      "source": "HedgeCo.Net",
-      "found_by": [
-        "google_firm",
         "google_keywords"
       ],
       "queries": [
-        "\"tokenized fund\" OR \"tokenised fund\" OR \"onchain fund\" OR \"tokenized money market\"",
-        "Stellar"
+        "\"tokenized deposits\" OR \"tokenised deposits\" OR \"Project Ensemble\" OR EnsembleTX"
       ],
-      "published": "2026-12-24T11:50:19+00:00",
-      "date_method": "rss",
+      "published": "2026-12-25T09:30:02.622000+00:00",
+      "date_method": "jsonld",
       "dates_found": {
-        "visible": "2026-12-24T00:00:00+00:00",
-        "rss": "2026-12-24T11:50:19+00:00"
+        "jsonld": "2026-12-25T09:30:02.622000+00:00",
+        "meta": "2026-12-25T09:30:02.622000+00:00",
+        "rss": "2026-12-26T01:29:12+00:00"
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 14.9,
-      "snippet": "Deutsche Asset Management Prepares Tokenized Euro Money Market Fund With State Street After Luxembourg Approval HedgeCo.Net",
-      "prescore": 9,
+      "age_hours": 64.9,
+      "snippet": "Four Cities, One Countdown: Quantum Deadlines, Tokenised Deposits and AI Agents That Can Topple a Bank FinanceX Magazine",
+      "prescore": 10,
       "prescore_reasons": [
-        "funds_and_debt: tokenized fund, tokenized money market fund",
         "money_and_settlement: tokenized deposit",
         "generic_tokenization: tokeniz, tokenis",
-        "watched firms: Stellar"
+        "watched firms: HSBC, Standard Chartered, Ant",
+        "geography: Hong Kong, HKMA"
       ],
       "status": "kept",
       "also_covered_by": []
     },
     {
-      "title": "Da Nang Financial Center is researching the application of asset tokenization technology.",
-      "url": "https://www.vietnam.vn/en/trung-tam-tai-chinh-da-nang-nghien-cuu-ung-dung-cong-nghe-token-hoa-tai-san",
-      "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGZHZkVZODctdWN4REZQSndCcVBkZTNrNzk5VEJiem9fZk0tYkVVWGJVNFFkdnUxcHZCSmQ0VkE0d2tEcko5eC03bkRBbFoxbkw5TlBTbmFvYzVEWERvYzl5eTRvU0k1V0ZWdGJqVGZ0Zjl2eDFFLThWNUlmUHRsbGN0VFh1WlpyVEQzdDV4SmpuYjV5Nk9GaVk5OTdvOGV5VE9B?oc=5",
-      "source": "Vietnam.vn",
+      "title": "XRP vs. XLM vs. HBAR: Institutional Adoption",
+      "url": "https://coinpaper.com/41387/xrp-vs-xlm-vs-hbar-institutional-adoption",
+      "google_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zcEtiNzl3SDd2SFNoLXhkLTUwTWdkdnJ5YlB6ZDFaV0FJLXZLTEMwYnFZV05xT2FMSkMwNFhQREx1UW9LaklzMWhYZVNfZEJ2cGhYdTA2R0t1STNxVUE0YmUyYkE4RTZ2anl4c0ZQem1ZVUN6bnVlYg?oc=5",
+      "source": "Coinpaper",
       "found_by": [
         "google_firm"
       ],
       "queries": [
-        "Standard Chartered"
+        "Franklin Templeton",
+        "Stellar"
       ],
-      "published": "2026-12-24T08:45:00+00:00",
+      "published": "2026-12-27T14:42:02.476000+00:00",
       "date_method": "jsonld",
       "dates_found": {
-        "jsonld": "2026-12-24T08:45:00+00:00",
-        "meta": "2026-12-24T08:45:00+00:00",
-        "rss": "2026-12-24T09:47:35+00:00"
+        "jsonld": "2026-12-27T14:42:02.476000+00:00",
+        "meta": "2026-12-27T14:42:02.476000+00:00",
+        "visible": "2026-12-27T00:00:00+00:00",
+        "rss": "2026-12-27T14:44:26+00:00"
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 18.0,
-      "snippet": "Da Nang Financial Center is researching the application of asset tokenization technology. Vietnam.vn",
+      "age_hours": 11.7,
+      "snippet": "XRP vs. XLM vs. HBAR: Institutional Adoption Coinpaper",
       "prescore": 9,
       "prescore_reasons": [
         "funds_and_debt: real-world asset, real world asset",
         "generic_tokenization: tokeniz, tokenis",
-        "watched firms: Standard Chartered",
-        "geography: Singapore, Asia"
+        "watched firms: Stellar Development Foundation, Franklin Templeton, Standard Chartered"
       ],
       "status": "kept",
       "also_covered_by": []
     },
     {
-      "title": "VanEck Launches VLTXX, a Tokenized MMF Focused on Stablecoin Reserve Assets, Aiming to Capture Demand Ahead of GENIUS Act Implementation",
-      "url": "https://finance.biggo.com/news/cdad1679-ba5d-4202-932b-84a1457df642",
-      "google_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FQXgtQUt5WWdEaFVkT3dLY1VMVWk2SWVTYUxBeTdzZkRuYlp6cnlBb0stRE5HMWxMNUI5WUc1SElCSDhuVFNxUjZNb25raUd2RzhDWHdxOVUtbVltN0g3bTVHSW1WaVkteW1vbGVmR2hsNUpOMWc?oc=5",
-      "source": "BigGo Finance",
+      "title": "Avalanche's Tokenization Market Grows 74%, Reaching $854 Million",
+      "url": "https://www.kriptofoni.com/en/avalanche-avax-tokenization-market-growth/",
+      "google_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUdTk4Tm4zVmdqa2RMVV9qcFplU1E0dnBqemVPLXhqN3FqZXBpT3NOMUFPVkhpQ01NMzJMNGpWbjRBRkNBaXdUVEstNTg1MEU3dDFTQlFLVTd4aDQ1MWREbWVwdDUxX2FHVDFTbjhmLXBuTVRUWHN0MkRWQVo?oc=5",
+      "source": "Kriptofoni",
+      "found_by": [
+        "google_firm"
+      ],
+      "queries": [
+        "Janus Henderson"
+      ],
+      "published": "2026-12-25T19:22:00+00:00",
+      "date_method": "jsonld",
+      "dates_found": {
+        "jsonld": "2026-12-25T19:22:00+00:00",
+        "meta": "2026-12-25T19:22:00+00:00",
+        "visible": "2026-12-25T00:00:00+00:00",
+        "rss": "2026-12-25T19:22:00+00:00"
+      },
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 55.0,
+      "snippet": "Avalanche's Tokenization Market Grows 74%, Reaching $854 Million Kriptofoni",
+      "prescore": 9,
+      "prescore_reasons": [
+        "funds_and_debt: real-world asset, real world asset, RWA",
+        "generic_tokenization: tokeniz, tokenis",
+        "watched firms: Centrifuge, Janus Henderson, BlackRock"
+      ],
+      "status": "kept",
+      "also_covered_by": []
+    },
+    {
+      "title": "Stellar (XLM) Now Holds More Tokenized RWAs Than Solana: $5.06B",
+      "url": "https://cryptonews.net/news/altcoins/33947356/",
+      "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQNFZEcmFFSHRfQ0pvRXFXc2pTNWltVktsZHFia2Q0S2VrOFk2c2RsR2F3Q0x1elltSFdoZlMwNDVhRmZtcmFqTU16ekRiOERUdkxTT3JRNnBkUQ?oc=5",
+      "source": "Cryptonews.net",
+      "found_by": [
+        "google_firm"
+      ],
+      "queries": [
+        "Franklin Templeton",
+        "Stellar"
+      ],
+      "published": "2026-12-25T16:53:00+00:00",
+      "date_method": "jsonld",
+      "dates_found": {
+        "jsonld": "2026-12-25T16:53:00+00:00",
+        "meta": "2026-12-25T16:53:00+00:00",
+        "visible": "2026-12-25T00:00:00+00:00",
+        "rss": "2026-12-25T17:25:04+00:00"
+      },
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 57.5,
+      "snippet": "Stellar (XLM) Now Holds More Tokenized RWAs Than Solana: $5.06B Cryptonews.net",
+      "prescore": 9,
+      "prescore_reasons": [
+        "funds_and_debt: tokenized fund, tokenized money market fund, real-world asset",
+        "generic_tokenization: tokeniz, tokenis",
+        "watched firms: Stellar, Franklin Templeton, BlackRock"
+      ],
+      "status": "kept",
+      "also_covered_by": []
+    },
+    {
+      "title": "SBI Group Will Launch the JPYSC Stablecoin on the Ethereum Network",
+      "url": "https://incrypted.com/en/sbi-group-will-launch-the-jpysc-stablecoin-on-the-ethereum-network/",
+      "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkRYa2VKNWsxUktxQ0E5X09RWjc0cmQtUUVZV2lIbVNBYklsYWhoTDRvb2U0aDBWR1QwUzlmRzg5ejZrZ2hJc0Nod2VwOW1USHItR3UwbVNvdjZHTTUzVzNIQVBfRzFzeEhEcjlRaVF0U3dfZFNoVnRsY05OaWVxVk4xSjZjZC1QTEx6N05YeFdCZDJCSHJN?oc=5",
+      "source": "Incrypted",
       "found_by": [
         "google_firm",
         "google_keywords"
@@ -240,57 +241,62 @@
         "\"tokenized fund\" OR \"tokenised fund\" OR \"onchain fund\" OR \"tokenized money market\"",
         "BlackRock"
       ],
-      "published": "2026-12-24T03:35:21+00:00",
+      "published": "2026-12-25T10:32:06+00:00",
       "date_method": "jsonld",
       "dates_found": {
-        "jsonld": "2026-12-24T03:35:21+00:00",
-        "meta": "2026-12-24T03:35:21+00:00",
-        "visible": "2027-01-18T00:00:00+00:00",
-        "rss": "2026-12-24T03:35:00+00:00"
+        "jsonld": "2026-12-25T10:32:06+00:00",
+        "visible": "2027-01-06T00:00:00+00:00",
+        "rss": "2026-12-25T10:32:06+00:00"
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 23.2,
-      "snippet": "VanEck Launches VLTXX, a Tokenized MMF Focused on Stablecoin Reserve Assets, Aiming to Capture Demand Ahead of GENIUS Act Implementation BigGo Finance",
+      "age_hours": 63.8,
+      "snippet": "SBI Group and Startale Open Ethereum Transfers for ¥32.5 Billion JPYSC Stablecoin on January 6 index.vn",
       "prescore": 9,
       "prescore_reasons": [
-        "funds_and_debt: tokenized money market fund",
-        "money_and_settlement: stablecoin issuer",
+        "funds_and_debt: tokenized fund, tokenized money market fund",
         "generic_tokenization: tokeniz, tokenis",
-        "watched firms: BlackRock"
+        "watched firms: BlackRock",
+        "geography: Singapore"
       ],
       "status": "kept",
-      "also_covered_by": []
+      "also_covered_by": [
+        {
+          "source": "index.vn",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdjdKLWxXZFc4U3RjMi04T2FtQzNEN01mLTVjNTlfQS1ORWpqaktkVTRQTjlPeEZTRlpoM044eUlUUmN0dG9LeHFLci05ZVQyaDdXeUQ5M3JMc2psMXV6UVpOQlVzLWZFYkRkXzVWVjhyc2JUNlhaUF9sTEFJLWxYMkZPdFdmUjd0TG8tQVRXbHIta19yWDVfX2tReHVucDhqMDVPTzBiZ2VvWkdaTER3Zzd4dUszcE1tTXc?oc=5",
+          "title": "SBI Group and Startale Open Ethereum Transfers for ¥32.5 Billion JPYSC Stablecoin on January 6"
+        }
+      ]
     },
     {
-      "title": "Bank of America Patent and BlackRock Study Put XRP Ledger Back in Institutional Spotlight",
-      "url": "https://finance.biggo.com/news/85b7a0a7-8115-4dfd-96fd-14e7cb16a3d7",
-      "google_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FVE9Lczg1ZnBOQi12dlh6WWYyd3FXMmxLUzMxakI2aHlySlhLZHh2dEVCYVNfdTgxN2pHTEdtaTY5Y2pDOEVDcFIwRW9BQS1peDFvN0NTT2JObGMzaGxwX0dGeU15dFo3QkRIUWdFRHNXSDNuZlE?oc=5",
-      "source": "BigGo Finance",
+      "title": "Centrifuge’s JAAA becomes largest RWA collateral on Aave Horizon",
+      "url": "https://cryptobriefing.com/centrifuge-jaaa-largest-rwa-collateral-aave-horizon/",
+      "google_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRGtWWFVoWEZkMzFES3pnMjBKU0tDNHJ0QXlqQjdMeVNKbnRzUHhjRnVabVBEU0dXMUJheENVYVUzakNMUHo5Q1hJX2tueG83S2dJWDQ4RDF0ZWY3UmJiYW1hSXpiNHp2LWVuV1NHOGNZaHdUSVRudDdIYjFhX0FpOEU1TTdyUQ?oc=5",
+      "source": "Crypto Briefing",
       "found_by": [
         "google_firm"
       ],
       "queries": [
-        "BlackRock",
-        "Franklin Templeton"
+        "Centrifuge",
+        "Janus Henderson"
       ],
-      "published": "2026-12-23T16:05:13+00:00",
+      "published": "2026-12-26T11:59:42+00:00",
       "date_method": "jsonld",
       "dates_found": {
-        "jsonld": "2026-12-23T16:05:13+00:00",
-        "meta": "2026-12-23T16:05:13+00:00",
-        "visible": "2026-12-01T00:00:00+00:00",
-        "rss": "2026-12-23T16:05:00+00:00"
+        "jsonld": "2026-12-26T11:59:42+00:00",
+        "meta": "2026-12-26T11:59:42+00:00",
+        "visible": "2026-12-26T00:00:00+00:00",
+        "rss": "2026-12-26T11:59:42+00:00"
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 34.7,
-      "snippet": "Bank of America Patent and BlackRock Study Put XRP Ledger Back in Institutional Spotlight BigGo Finance",
-      "prescore": 9,
+      "age_hours": 38.4,
+      "snippet": "Centrifuge’s JAAA becomes largest RWA collateral on Aave Horizon Crypto Briefing",
+      "prescore": 8,
       "prescore_reasons": [
-        "funds_and_debt: real-world asset, real world asset",
+        "funds_and_debt: tokenized fund, real-world asset, real world asset",
         "generic_tokenization: tokeniz, tokenis",
-        "watched firms: Stellar, Franklin Templeton, BlackRock"
+        "watched firms: Centrifuge, Janus Henderson"
       ],
       "status": "kept",
       "also_covered_by": []
@@ -312,12 +318,12 @@
       "dates_found": {
         "jsonld": "2026-12-24T22:01:45+00:00",
         "meta": "2026-12-24T22:01:45+00:00",
-        "visible": "2026-12-24T00:00:00+00:00",
+        "visible": "2026-12-27T00:00:00+00:00",
         "rss": "2026-12-24T22:01:45+00:00"
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 4.7,
+      "age_hours": 76.3,
       "snippet": "Centrifuge Removes Exchange Ratio From Its Token-to-Equity Plan TOKENPOST",
       "prescore": 8,
       "prescore_reasons": [
@@ -329,109 +335,33 @@
       "also_covered_by": []
     },
     {
-      "title": "Stellar XLM Price Drivers: Why Adoption Hasn't Lifted XLM",
-      "url": "https://financefeeds.com/stellar-xlm-price-drivers-cross-border-payments/",
-      "google_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HekxKREhLWE90bVBhcnd1aG9waV9LdlRtb09zUWNMYXJoXzVrbWI2UGpDdHZCNmRKQ1lfZDJUSXQ3Wk9fbmVkeVlYX1d5ZUpOOFRjNFNXMk42MmFrQTBTZm96WHFkZVVzSkxmVG03VU9EOE91UF9PSk5JcDAyQQ?oc=5",
-      "source": "FinanceFeeds",
+      "title": "Brazil Tokenization Tests Get Central Bank Watchers, 1 on Stellar",
+      "url": "https://cryptonews.net/news/blockchain/33945253/",
+      "google_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMVXlNY281eHlfOHE1Y1RhM0VPb05PS3Nsd2E2cUctVkZvM0VURDNoWkhrRFFzV0E1LUMxRnBXQVFGaklucGhZTXlUS1pxU2NlWFQycEZJYnkzX09h?oc=5",
+      "source": "Cryptonews.net",
       "found_by": [
         "google_firm"
       ],
       "queries": [
-        "Franklin Templeton",
         "Stellar"
       ],
-      "published": "2026-12-23T16:25:12+00:00",
+      "published": "2026-12-24T20:48:00+00:00",
       "date_method": "jsonld",
       "dates_found": {
-        "jsonld": "2026-12-23T16:25:12+00:00",
-        "meta": "2026-12-23T16:25:12+00:00",
-        "visible": "2026-02-09T00:00:00+00:00",
-        "rss": "2026-12-23T16:25:12+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 34.3,
-      "snippet": "Stellar XLM Price Drivers: Why Adoption Hasn't Lifted XLM FinanceFeeds",
-      "prescore": 8,
-      "prescore_reasons": [
-        "funds_and_debt: tokenized money market fund, real-world asset, real world asset",
-        "generic_tokenization: tokeniz, tokenis",
-        "watched firms: Stellar Development Foundation, Franklin Templeton"
-      ],
-      "status": "kept",
-      "also_covered_by": []
-    },
-    {
-      "title": "Can Stellar Succeed as a Payments Network While XLM’s Price Stays Low?",
-      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/24/can-stellar-succeed-as-a-payments-network-while-xlms-price-stays-low/?tpid=1563369&tv=link",
-      "google_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWU9BTkR0TWEtdVJiV0hjS1lrSG0wY3N2dkxua2t2akJCMVJ0enF2Mm5DOU13aWtMTzkwUzdGUUtjTWFPZnFtaHZXVXVlYTJLY3BTdGVZUWQwZG13cjJTZ2l6YUlQYU5abTFKNTY0RDB4SDJYRU1jLWJxVzlfbHpUOXA3M1J1V3djVkhRSWlWT3hRTml5NkxiLVpQc3lVNzBoc3lCYmdnR2dGTnc4Yk5BT3JxUlN6UnlCNl95a1RYS0VwaDRobnJ1dV8tV0wzLU1OLUdneVZmMm00TGt5bEpkQzNR?oc=5",
-      "source": "24/7 Wall St.",
-      "found_by": [
-        "google_firm"
-      ],
-      "queries": [
-        "Franklin Templeton",
-        "Stellar",
-        "Stellar Development Foundation"
-      ],
-      "published": "2026-12-24T21:23:52+00:00",
-      "date_method": "jsonld",
-      "dates_found": {
-        "jsonld": "2026-12-24T21:23:52+00:00",
-        "meta": "2026-12-24T21:23:52+00:00",
+        "jsonld": "2026-12-24T20:48:00+00:00",
+        "meta": "2026-12-24T20:48:00+00:00",
         "visible": "2026-12-24T00:00:00+00:00",
-        "rss": "2026-12-24T21:23:00+00:00",
-        "url": "2026-12-24T00:00:00+00:00"
+        "rss": "2026-12-24T21:20:02+00:00"
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 5.4,
-      "snippet": "Can Stellar Succeed as a Payments Network While XLM’s Price Stays Low? 24/7 Wall St.",
-      "prescore": 7,
+      "age_hours": 77.6,
+      "snippet": "Brazil Tokenization Tests Get Central Bank Watchers, 1 on Stellar Cryptonews.net",
+      "prescore": 8,
       "prescore_reasons": [
         "funds_and_debt: tokenized fund",
         "generic_tokenization: tokeniz, tokenis",
-        "watched firms: Stellar Development Foundation"
-      ],
-      "status": "kept",
-      "also_covered_by": [
-        {
-          "source": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOREdkNkRZM09mTV9mVjgySjZseTZydFZ1N1o5c2dLSU5BakVidC1XZFJSSEpySk1QTm5HM0xrN3VGRlJfQWQwcUZ3emZuTm80RVlEcmpaMGVwVWg3U0ZrY0NjSWQ3S0Z0RVdfWm9EdXQ3UE5qcWd6OGM3RDN6R0lkQ09DYTVzeVV4dl9mbnVZbDJyTmlvcW05S19wNEhwbUZ5dUtfcDhudWd5dHA4dERCeGhYWHpNdjNDUUo1UUlpMU1ieG1VZnc?oc=5",
-          "title": "Can Stellar Succeed as a Payments Network While XLM’s Price Stays Low?"
-        }
-      ]
-    },
-    {
-      "title": "Zcash ETF Outpaces XRP and Solana Funds in Average Monthly Inflows",
-      "url": "https://koinbulteni.com/en/zcash-etf-outpaces-xrp-and-solana-funds-in-average-monthly-inflows-295982.html",
-      "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM2FrdHlLb29SaE9waE1KU2Z1MDNQekxZa2lmQ2lXdVVIWHNBQ0dHRVF3Y2ZZbXA1aG50QXZQYS1iQlZTSXFUSE9LTWtkdndPdXZsbW0zS1NkLUt0TmE0NFpva0lTZkM1M2tBY2x0ZGhZUzUwRnlVRktOcDJOclJxbjlNTEExWEp6alpfemtmU2pBRW1mSkJ0Z2ZMUWc3UER0SUJFZGRYZXM?oc=5",
-      "source": "Koin Bülteni",
-      "found_by": [
-        "google_firm"
-      ],
-      "queries": [
-        "Franklin Templeton"
-      ],
-      "published": "2026-12-24T17:23:06+00:00",
-      "date_method": "jsonld",
-      "dates_found": {
-        "jsonld": "2026-12-24T17:23:06+00:00",
-        "meta": "2026-12-24T17:23:06+00:00",
-        "visible": "2026-12-24T00:00:00+00:00",
-        "rss": "2026-12-24T17:23:06+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 9.4,
-      "snippet": "Zcash ETF Outpaces XRP and Solana Funds in Average Monthly Inflows Koin Bülteni",
-      "prescore": 7,
-      "prescore_reasons": [
-        "funds_and_debt: real-world asset, real world asset",
-        "money_and_settlement: stablecoin license",
-        "watched firms: Franklin Templeton",
-        "geography: Hong Kong, Asia",
-        "noise: meme coin"
+        "watched firms: Stellar, BlackRock"
       ],
       "status": "kept",
       "also_covered_by": []
@@ -450,21 +380,159 @@
       "published": "2026-12-24T15:34:59+00:00",
       "date_method": "rss",
       "dates_found": {
-        "visible": "2026-12-23T00:00:00+00:00",
+        "visible": "2026-12-24T00:00:00+00:00",
         "rss": "2026-12-24T15:34:59+00:00"
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 11.2,
+      "age_hours": 82.8,
       "snippet": "Securitize adds tokenized funds with BlackRock, Neuberger Berman and ARK Invest Crypto Briefing",
+      "prescore": 8,
+      "prescore_reasons": [
+        "funds_and_debt: tokenized fund, RWA",
+        "generic_tokenization: tokeniz, tokenis",
+        "watched firms: Centrifuge, BlackRock"
+      ],
+      "status": "kept",
+      "also_covered_by": []
+    },
+    {
+      "title": "CoinDesk flags 36-day countdown to Hong Kong’s crypto hub claim",
+      "url": "https://cryptobriefing.com/coindesk-hong-kong-crypto-hub-countdown/",
+      "google_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaa095RGJUdUNIUVFNZmRkY3czeXRoSUVxVU5wWHBLbjdUcEJTaS1UY05CRTJ3bE9qeE5Xa0xDTGxTQkMyRTJJX2JzOVJKNENBMy1JeThwX0tCMmlfLUZmbi1Jd1hVbTdwYnVDRDhvbXRpVHhKYkE?oc=5",
+      "source": "Crypto Briefing",
+      "found_by": [
+        "google_firm"
+      ],
+      "queries": [
+        "Anchorpoint",
+        "HSBC"
+      ],
+      "published": "2026-12-27T16:33:44+00:00",
+      "date_method": "jsonld",
+      "dates_found": {
+        "jsonld": "2026-12-27T16:33:44+00:00",
+        "meta": "2026-12-27T16:33:44+00:00",
+        "visible": "2026-12-27T00:00:00+00:00",
+        "rss": "2026-12-27T16:33:44+00:00"
+      },
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 9.8,
+      "snippet": "CoinDesk flags 36-day countdown to Hong Kong’s crypto hub claim Crypto Briefing",
       "prescore": 7,
       "prescore_reasons": [
-        "funds_and_debt: tokenized fund, real-world asset, real world asset",
+        "money_and_settlement: stablecoin issuer",
+        "watched firms: Anchorpoint",
+        "geography: Hong Kong"
+      ],
+      "status": "kept",
+      "also_covered_by": []
+    },
+    {
+      "title": "BlackRock's BUIDL Fund Records $166 Million in Net Outflows on Avalanche",
+      "url": "https://www.kriptofoni.com/en/blackrock-buidl-avalanche-net-outflows/",
+      "google_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94U1NYN3Q3SXdGMUVVMk9yUV9UdE1xcDhpZ3AwaGlyaWZwRzRWa05iMkpGZ1hSekVjYklEZFBHZFV2dTBzclNLZlVUWk1sU0FieUViZXNPY3hLVGQ4X3ZqVll6X3d4MHFlVUNveXB0Sk9DbkRpTHozXw?oc=5",
+      "source": "Kriptofoni",
+      "found_by": [
+        "google_firm"
+      ],
+      "queries": [
+        "BlackRock"
+      ],
+      "published": "2026-12-25T14:47:00+00:00",
+      "date_method": "jsonld",
+      "dates_found": {
+        "jsonld": "2026-12-25T14:47:00+00:00",
+        "meta": "2026-12-25T14:47:00+00:00",
+        "visible": "2026-12-25T00:00:00+00:00",
+        "rss": "2026-12-25T14:47:00+00:00"
+      },
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 59.6,
+      "snippet": "BlackRock's BUIDL Fund Records $166 Million in Net Outflows on Avalanche Kriptofoni",
+      "prescore": 7,
+      "prescore_reasons": [
+        "funds_and_debt: real-world asset, real world asset, RWA",
         "generic_tokenization: tokeniz, tokenis",
         "watched firms: BlackRock"
       ],
       "status": "kept",
       "also_covered_by": []
+    },
+    {
+      "title": "Crypto & Stablecoin Licenses Entering 2027: 5 Major Jurisdictions Compared",
+      "url": "https://phemex.com/academy/crypto-exchange-licenses-compared-2027-mica-hong-kong-singapore-poland-kazakhstan",
+      "google_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR3V3VnJmSjNURlRaQU9zVGNPSXhZbGVzR3ZXS1RoV2FlUlBGZnU1QVgwdEItMTBUS3Fmc28xM2hTazM4MU5KRk9oZ2NXSjdRTWRnb1d1dDV0b1JnclVDWmVkSjJDaC1YOUZPcTJZQ0g1X3hjVjlYOFlqaEU5YzUtV0p0YWNRSm5mblBhRU5LSmNLaS13N1ZnM05ybTZ0MXpZQUhORm1BLUpBSW1R?oc=5",
+      "source": "Phemex",
+      "found_by": [
+        "google_firm",
+        "google_keywords"
+      ],
+      "queries": [
+        "Anchorpoint",
+        "HKMA stablecoin licence OR license",
+        "HSBC"
+      ],
+      "published": "2026-12-25T09:22:11.090000+00:00",
+      "date_method": "jsonld",
+      "dates_found": {
+        "jsonld": "2026-12-25T09:22:11.090000+00:00",
+        "visible": "2026-10-14T00:00:00+00:00",
+        "rss": "2026-12-25T09:34:48+00:00"
+      },
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 65.0,
+      "snippet": "Crypto & Stablecoin Licenses Entering 2027: 5 Major Jurisdictions Compared Phemex",
+      "prescore": 7,
+      "prescore_reasons": [
+        "money_and_settlement: stablecoin license",
+        "watched firms: Anchorpoint",
+        "geography: Hong Kong, HKMA, SFC"
+      ],
+      "status": "kept",
+      "also_covered_by": []
+    },
+    {
+      "title": "Can Stellar Succeed as a Payments Network While XLM’s Price Stays Low?",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/BEN/pressreleases/9432295/can-stellar-succeed-as-a-payments-network-while-xlms-price-stays-low/",
+      "google_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOczNqZ3QzeFN4bE1yNkpiQTlNNkVqOEZQcmUxdHExZno4UnRqSWZMUldyOFdzZXlMMUk3bmZWVlhwRk5QOW5CaDNHYnd2aW1CaGVDTW9aODIycDNYdzd1MW5oR0ZwdG02Rl9oVEpHVmZINW5EcVY5d01fbnctMmVwWUdlWldlR1dPS21maV9pblBBZm5KbjFhaWtOV0pCVDlqVEE0LXV5YkNsWmlPVHFDQ2VoUndNcl9ydkNaT21SM3NLMVpGQWl6OEFJUUtwdi0zUzFNWmRRQjBNRXlaWklnYzNtRnJGRTQ?oc=5",
+      "source": "The Globe and Mail",
+      "found_by": [
+        "google_firm"
+      ],
+      "queries": [
+        "Franklin Templeton",
+        "Stellar",
+        "Stellar Development Foundation"
+      ],
+      "published": "2026-12-24T15:36:00+00:00",
+      "date_method": "jsonld",
+      "dates_found": {
+        "jsonld": "2026-12-24T15:36:00+00:00",
+        "visible": "2026-12-23T00:00:00+00:00",
+        "rss": "2026-12-24T08:00:00+00:00"
+      },
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 82.8,
+      "snippet": "Can Stellar Succeed as a Payments Network While XLM’s Price Stays Low? The Globe and Mail",
+      "prescore": 7,
+      "prescore_reasons": [
+        "funds_and_debt: tokenized fund",
+        "generic_tokenization: tokeniz, tokenis",
+        "watched firms: Stellar Development Foundation"
+      ],
+      "status": "kept",
+      "also_covered_by": [
+        {
+          "source": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOREdkNkRZM09mTV9mVjgySjZseTZydFZ1N1o5c2dLSU5BakVidC1XZFJSSEpySk1QTm5HM0xrN3VGRlJfQWQwcUZ3emZuTm80RVlEcmpaMGVwVWg3U0ZrY0NjSWQ3S0Z0RVdfWm9EdXQ3UE5qcWd6OGM3RDN6R0lkQ09DYTVzeVV4dl9mbnVZbDJyTmlvcW05S19wNEhwbUZ5dUtfcDhudWd5dHA4dERCeGhYWHpNdjNDUUo1UUlpMU1ieG1VZnc?oc=5",
+          "title": "Can Stellar Succeed as a Payments Network While XLM’s Price Stays Low?"
+        }
+      ]
     },
     {
       "title": "Grayscale Identified Five Ways to Make Money with Cryptocurrencies: Which Projects Made the List",
@@ -486,7 +554,7 @@
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 11.2,
+      "age_hours": 82.8,
       "snippet": "Grayscale Identified Five Ways to Make Money with Cryptocurrencies: Which Projects Made the List Incrypted",
       "prescore": 7,
       "prescore_reasons": [
@@ -519,7 +587,7 @@
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 12.4,
+      "age_hours": 84.0,
       "snippet": "Crypto Rules Shift in Asia: Hong Kong Issues First Stablecoin Licenses, Japan Clears Path for Tax Cut Koin Bülteni",
       "prescore": 7,
       "prescore_reasons": [
@@ -531,106 +599,66 @@
       "also_covered_by": []
     },
     {
-      "title": "Asian Regulators Advanced Stablecoin and Crypto Rules in 2026",
-      "url": "https://www.tokenpost.com/news/regulation/81912",
-      "google_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5MkYwa25zTmwxMjYyZS1IM3hTT1JyN19HMGk1bFlpYkxLeU1OazR3Y3FrTEJNLVczTy1GQ1VQN1k2M0JSNFJQa0RiMW9GSFBkcjJZZGFydHRHbEU?oc=5",
-      "source": "TOKENPOST",
+      "title": "Hyperliquid builder fees top $100 million in 2026, Delphi Digital says",
+      "url": "https://cryptobriefing.com/hyperliquid-builder-fees-top-100-million/",
+      "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rc0Y2TmZ4Y1Z5amJLVUtsMnF0MkhjUU1RajdGaWpwNmVCTFlHMXBWLUZZckI0bHBteUNOYlpvb1lqb0tialJKSWdVU0l5THJENkNKeDd2U0lqOXBIMWstLUpYQTJRaVpTOFV0UXotRnR6YUM1VGc4?oc=5",
+      "source": "Crypto Briefing",
       "found_by": [
         "google_firm"
       ],
       "queries": [
-        "Anchorpoint",
-        "HSBC"
+        "Centrifuge"
       ],
-      "published": "2026-12-24T14:06:18+00:00",
+      "published": "2026-12-26T16:45:34+00:00",
       "date_method": "jsonld",
       "dates_found": {
-        "jsonld": "2026-12-24T14:06:18+00:00",
-        "meta": "2026-12-24T14:06:18+00:00",
-        "visible": "2026-12-24T00:00:00+00:00",
-        "rss": "2026-12-24T14:06:18+00:00"
+        "jsonld": "2026-12-26T16:45:34+00:00",
+        "meta": "2026-12-26T16:45:34+00:00",
+        "visible": "2026-12-26T00:00:00+00:00",
+        "rss": "2026-12-26T16:45:34+00:00"
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 12.7,
-      "snippet": "Asian Regulators Advanced Stablecoin and Crypto Rules in 2026 TOKENPOST",
-      "prescore": 7,
+      "age_hours": 33.6,
+      "snippet": "Hyperliquid builder fees top $100 million in 2026, Delphi Digital says Crypto Briefing",
+      "prescore": 6,
       "prescore_reasons": [
-        "money_and_settlement: stablecoin license, stablecoin issuer",
-        "watched firms: Anchorpoint",
-        "geography: Hong Kong, Singapore"
+        "funds_and_debt: RWA",
+        "watched firms: Centrifuge"
       ],
       "status": "kept",
       "also_covered_by": []
     },
     {
-      "title": "Grayscale Reveals 5 Ways to Generate Income from Cryptocurrencies! Here Are the Prominent Altcoins and Their Return Rates!",
-      "url": "https://en.bitcoinsistemi.com/grayscale-reveals-5-ways-to-generate-income-from-cryptocurrencies-here-are-the-prominent-altcoins-an/",
-      "google_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVTkxbEk0TTNTbFZqU2Nlek5wQzBZQURFQl9nV3ZZdnpSaU9PdS1tVWduaktiUmdJMXFWaGdFWFFoVmQ3SmVicksyR1RzWGpXME5VN3BvXzFqb1ZRZGt4NXlhN2pQXzk4dUMtektyYWhKMDlZM3cyRUVsbDR1NkhUWG1DeTg0VGcxdWwzUk5kc2premFfVzA0WHh5dE0yMlFFSFFfZmZESXRETlMwZUJtUzZXbHRfbFZkR1M4YUFyMTlxYTI0ZzZRYWhGdw?oc=5",
-      "source": "Bitcoin Sistemi",
-      "found_by": [
-        "google_firm"
-      ],
-      "queries": [
-        "Janus Henderson"
-      ],
-      "published": "2026-12-23T18:49:17+00:00",
-      "date_method": "jsonld",
-      "dates_found": {
-        "jsonld": "2026-12-23T18:49:17+00:00",
-        "meta": "2026-12-23T18:49:17+00:00",
-        "visible": "2026-12-23T00:00:00+00:00",
-        "rss": "2026-12-23T18:49:17+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 31.9,
-      "snippet": "Grayscale Reveals 5 Ways to Generate Income from Cryptocurrencies! Here Are the Prominent Altcoins and Their Return Rates! Bitcoin Sistemi",
-      "prescore": 7,
-      "prescore_reasons": [
-        "funds_and_debt: real-world asset, real world asset, RWA",
-        "generic_tokenization: tokeniz, tokenis",
-        "watched firms: Janus Henderson"
-      ],
-      "status": "kept",
-      "also_covered_by": [
-        {
-          "source": "Cryptonews.net",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hbkd2ZUx0aXl0NmkyY3h1d1dtYmE2S3NHbmpWcU16aTNuTG5xLURybUlKN0FnVjRPMWEtOUVBbFdnU1RobUNOVmRzZm1FdENIaFFCWjRadEN1QQ?oc=5",
-          "title": "Grayscale Reveals 5 Ways to Generate Income from Cryptocurrencies! Here Are the Prominent Altcoins and Their Return Rates!"
-        }
-      ]
-    },
-    {
-      "title": "SWIFT's New Ledger Coordinates, Not Settles, Payments, Reviving XRP Speculation",
-      "url": "https://finance.biggo.com/news/4c1de34e-0a71-4e2d-92d1-23d8569b314b",
-      "google_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJWFFuNjFOMHJWNGlCSGNqQTJiSnpjYS1ackpCQUE5Si1nTGYwZjM3U2pRck5zXzlKWmhid2FpSHRiazY0YVlNMjR0VHUtM3dOdHJRSGdSa25NMnAwYzZPWlFoS1p1Y2IwMW1HZEpGZmpESUkzOEE?oc=5",
-      "source": "BigGo Finance",
+      "title": "SBI And DigiFT Structure JYM For 24/7 Trading And USDC Settlement",
+      "url": "https://www.onebullex.com/news/articles/sbi-and-digift-structure-jym-for-24-7-trading-and-usdc-settlement",
+      "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSmQ1ZFk3TlJia1h2bkhiT3Vtckxad0FyZVhNZldNd3Z6S0htSV9KMEZ0VlRNM0k4X0UzUnM0R28yVTZrSkFUM3d5VXlicEdoLVJLRFc0ODVoankyQVJrVEpTdUR3YTRyeU8zUVZ3UjdOLVRrQ25Gd2tWTjM1WGtITjNiV1BubmNtVUlEVmhnOWtybjFFU0ZUTVp1TjVNOHEtRElPLXVyOW8?oc=5",
+      "source": "OneBullEx",
       "found_by": [
         "google_firm",
         "google_keywords"
       ],
       "queries": [
-        "\"tokenized deposits\" OR \"tokenised deposits\" OR \"Project Ensemble\" OR EnsembleTX",
-        "HSBC"
+        "\"tokenized fund\" OR \"tokenised fund\" OR \"onchain fund\" OR \"tokenized money market\"",
+        "Franklin Templeton"
       ],
-      "published": "2026-12-23T16:55:31+00:00",
+      "published": "2026-12-26T00:45:05+00:00",
       "date_method": "jsonld",
       "dates_found": {
-        "jsonld": "2026-12-23T16:55:31+00:00",
-        "meta": "2026-12-23T16:55:31+00:00",
-        "visible": "2026-07-09T00:00:00+00:00",
-        "rss": "2026-12-23T16:55:00+00:00"
+        "jsonld": "2026-12-26T00:45:05+00:00",
+        "meta": "2026-12-26T00:45:05+00:00",
+        "visible": "2027-01-06T00:00:00+00:00",
+        "rss": "2026-12-26T07:00:07+00:00"
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 33.8,
-      "snippet": "SWIFT's New Ledger Coordinates, Not Settles, Payments, Reviving XRP Speculation BigGo Finance",
-      "prescore": 7,
+      "age_hours": 49.6,
+      "snippet": "SBI And DigiFT Structure JYM For 24/7 Trading And USDC Settlement OneBullEx",
+      "prescore": 6,
       "prescore_reasons": [
-        "money_and_settlement: tokenized deposit",
+        "funds_and_debt: tokenized fund, real-world asset, real world asset",
         "generic_tokenization: tokeniz, tokenis",
-        "watched firms: HSBC, Standard Chartered"
+        "geography: Singapore"
       ],
       "status": "kept",
       "also_covered_by": []
@@ -656,7 +684,7 @@
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 2.6,
+      "age_hours": 74.2,
       "snippet": "ETF Outflows Might Change The Case For Investing In BlackRock Stock (BLK) Simply Wall St",
       "prescore": 6,
       "prescore_reasons": [
@@ -668,279 +696,188 @@
       "also_covered_by": []
     },
     {
-      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
-      "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
-      "google_url": "",
-      "source": "The Block",
-      "found_by": [
-        "google_keywords",
-        "rss"
-      ],
-      "queries": [
-        "\"real-world assets\" tokenization Asia"
-      ],
-      "published": "2026-12-24T08:25:11+00:00",
-      "date_method": "jsonld",
-      "dates_found": {
-        "jsonld": "2026-12-24T08:25:11+00:00",
-        "meta": "2026-12-24T08:24:09+00:00",
-        "visible": "2026-12-23T00:00:00+00:00",
-        "rss": "2026-12-24T08:25:11+00:00",
-        "url": "2026-12-24T00:00:00+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 18.3,
-      "snippet": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
-      "prescore": 6,
-      "prescore_reasons": [
-        "funds_and_debt: RWA",
-        "generic_tokenization: tokeniz, tokenis",
-        "geography: Asia"
-      ],
-      "status": "kept",
-      "also_covered_by": [
-        {
-          "source": "HedgeCo.Net",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONnF0Rm5JcWlYeUhrajkyVU4yYTNxUEdrLTRldmgtMFhHMzFlX3l2RXpzdENCYmp1UF9YX3ZBbzNMeVNuaGNUTmpYZ1RFZ003NVhqU1Bhd0hWcjZYdWh5dGdId1B4R3VCQUxyM3ZKRFYwM3V6ZkNyMnBqZ3hDYjlBR3haRHlibTdUQlVEVlVJNGxBS1Yyb1ZBaE5WbnZNQWJKaUZaY2xNekxzOEFKaDNIY1NZcUgydFE2MWYteVV6dUdrYVNRZGhxbVZTU2xFSlNzbWY5dktKaDBpQQ?oc=5",
-          "title": "Ondo Finance and Asset Management One Sign MOU to Explore Tokenizing Japanese ETFs on Public Blockchains"
-        }
-      ]
-    },
-    {
-      "title": "DigitalX to Hold Gold Token Giveaway to Mark RWA Section Launch",
-      "url": "https://www.asiae.co.kr/en/article/crypto/2026122415550371462",
-      "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uWi0xYmFQSmk0WlRZdmY5cjF2T1Qwc2tHUEswaXZ2N0x5ZWx0a3haUEtsR2tYbEs1SUo2dnRnR1lJSldTa1ZmZTFKMU9NNlBPN1E1WDh2UXg3OEllRm9idVlac1lISFlQZ3BsSF9n?oc=5",
-      "source": "아시아경제",
+      "title": "Tech wrapped 2026",
+      "url": "https://www.klsescreener.com/v2/news/view/1845818/Tech_wrapped_2026",
+      "google_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFdDBuTnNSVXZ2VURBa1NwNFRHZlVicUk2Ml91WUVMemUyU3poM0hubmRWQ29EWk1zX2JXemY2YW9MbHJHYjB4UXRhTnFQLVVGUTRVWEFuTXhGT1pxRWpTQTN0bW80VzZVX3hfbnludW5URVpIWVE?oc=5",
+      "source": "KLSE Screener",
       "found_by": [
         "google_keywords"
       ],
       "queries": [
-        "\"real-world assets\" tokenization Asia"
+        "\"tokenized deposits\" OR \"tokenised deposits\" OR \"Project Ensemble\" OR EnsembleTX"
       ],
-      "published": "2026-12-24T06:55:03+00:00",
-      "date_method": "meta",
+      "published": "2026-12-27T16:04:56+00:00",
+      "date_method": "rss",
       "dates_found": {
-        "meta": "2026-12-24T06:55:03+00:00",
-        "visible": "2027-01-06T00:00:00+00:00",
-        "rss": "2026-12-24T06:55:03+00:00"
+        "visible": "2026-12-28T00:00:00+00:00",
+        "rss": "2026-12-27T16:04:56+00:00"
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 19.8,
-      "snippet": "DigitalX to Hold Gold Token Giveaway to Mark RWA Section Launch 아시아경제",
-      "prescore": 6,
-      "prescore_reasons": [
-        "funds_and_debt: real-world asset, real world asset, RWA",
-        "generic_tokenization: tokeniz, tokenis",
-        "geography: Asia"
-      ],
-      "status": "kept",
-      "also_covered_by": [
-        {
-          "source": "아시아경제",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsbnhBX002UUVlWW95WnNUSVpfUl9iYnk1VEJhQ2c1b2hCN3pLNkl0UEd1Sy05M1R1MVFfQmgwbTQ5czhQbFZwQmtObFItaEsyS1R3NG1fejc0RzRNZzAwQkFQVmF6SVhGSmdUMTl1bmplZw?oc=5",
-          "title": "DigitalX to Hold Gold Token Giveaway to Mark RWA Section Launch"
-        }
-      ]
-    },
-    {
-      "title": "Standard Chartered, Vietnam International Financial Center in Danang partner on sustainable finance, innovation",
-      "url": "https://theinvestor.vn/standard-chartered-vietnam-international-financial-center-in-danang-partner-on-sustainable-finance-innovation-d20761.html",
-      "google_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ3pBWGlDUzRPejY5WF81TkUxQmViRU1TaExDdzlZcjR2aXEyMW5SdThoZzdJUDJYOWZma1FKbFlwUHIwUUc0SWpZOWJTNVdEWGI2Ui1lNzZ1N0hfSDZ3RTFrVVROQnFEdFU3dzkwc2p5eEx4U0FGQ0tTNXVFbzBUNUhHdDhvWkpIYU1IbDZMX1BTMmNNYmpGZk1SN1daejltRTk2d1B3UjhnZVZMdXhwRzV6VkwzNkdoZ05pNUJkYW5VaUx5ZFNzVWxWSWtEalZQMmN6bTZzYV9YMWZG?oc=5",
-      "source": "Theinvestor",
-      "found_by": [
-        "google_firm"
-      ],
-      "queries": [
-        "Standard Chartered"
-      ],
-      "published": "2026-12-24T03:57:00+00:00",
-      "date_method": "jsonld",
-      "dates_found": {
-        "jsonld": "2026-12-24T03:57:00+00:00",
-        "visible": "2026-12-24T00:00:00+00:00",
-        "rss": "2026-12-24T03:57:00+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 22.8,
-      "snippet": "Standard Chartered, Vietnam International Financial Center in Danang partner on sustainable finance, innovation Theinvestor",
-      "prescore": 6,
-      "prescore_reasons": [
-        "generic_tokenization: tokeniz, tokenis",
-        "watched firms: Standard Chartered",
-        "geography: Singapore"
-      ],
-      "status": "kept",
-      "also_covered_by": [
-        {
-          "source": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONC0yTjJmQjlIZUtvQlRTTHZsMXg0NEtnVW1wY05xLUlxN085ZFJrOXJUWUl3cEVkX2gzWVVYREtUeWZMdnN5MWFTNDFpWFJnSGQtc29sMzByUEhaSV8wMHBQSzlVZWFJZWlTWkMwVTk5cllBM21aV29IWDV3TEpIN2lnT29kMnJyb1lZSG96djVsaHlvcDJYM0VlWFZUSkNV?oc=5",
-          "title": "Standard Chartered partners in developing the Da Nang International Financial Centre."
-        }
-      ]
-    },
-    {
-      "title": "Ireland Crypto Panel: Ripple, BlackRock, Kraken Among 15 Advisers",
-      "url": "https://cryptonews.net/news/legal/33946192/",
-      "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoTG55b2lEYTRiNXE0Q01sbnppTTByMFRtT3ZtVzUwUWN4Z25XSDRiV0ZlSmpfMTR2bUtVVVBmQU5tX21uVkh4Q1hyT25DZkgyS0FqOWln?oc=5",
-      "source": "Cryptonews.net",
-      "found_by": [
-        "google_firm"
-      ],
-      "queries": [
-        "BlackRock",
-        "HSBC"
-      ],
-      "published": "2026-12-24T20:57:00+00:00",
-      "date_method": "jsonld",
-      "dates_found": {
-        "jsonld": "2026-12-24T20:57:00+00:00",
-        "meta": "2026-12-24T20:57:00+00:00",
-        "visible": "2026-12-23T00:00:00+00:00",
-        "rss": "2026-12-24T21:20:58+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 5.8,
-      "snippet": "Ireland Crypto Panel: Ripple, BlackRock, Kraken Among 15 Advisers Cryptonews.net",
-      "prescore": 5,
-      "prescore_reasons": [
-        "generic_tokenization: tokeniz, tokenis",
-        "watched firms: BlackRock, HSBC"
-      ],
-      "status": "kept",
-      "also_covered_by": []
-    },
-    {
-      "title": "Standard Chartered (LSE:STAN) Pushes Deeper Into Digital Assets On Undervalued View",
-      "url": "https://simplywall.st/stocks/gb/banks/lse-stan/standard-chartered-shares/news/standard-chartered-lsestan-pushes-deeper-into-digital-assets",
-      "google_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU1gxSTZabzN3bG5lNEhYX2gzTUdOVTZpLUxXRHFsT0hnTjYySUZWWkZSQU1sN2lYZ0p2TURNOE0yUVJSQ3BpaGtudTdjWDJnaGJpenlBRkpDYzBpcnJ5YWtNQTl0eER6YW9ucVdKMjdNQldmTXNuSTN6RU9EYTlPTWpQZFZTXzJJdWJsM0tCZWhuUEJGb2FFdU1ZMHBrV2dEZ3dRNWFaamsxUGE3RTRNRVZHYWZYd3RsOG1iUnhKdDljY2hlVVgxTEtQXzN3b2xvR3g4bdIB2gFBVV95cUxQcmJjWHN6b3FHX0NoLWNpekxuTWtnLURoeWE2ZEN4bnY5YTJqR0RvdzhOUFdydHFHUEFUMXF0YVEzTVJhcnRWSnY2Wm1pU2tmWnA2RjQ2VEpIZm9SWVNjTDdQMEtSTEhUcEpHTU15ZjY5SDVnck45b21MbkZRRnMyck42SHNqakJmUWRIamtNTnp4VVhUWEFRTzRxYzFzTWpibHZoVDh4dWZ4dTVpalc0T2ViSmhGMzluVDJPaWNMWnNWUDM1aTd1ZGFORUpfNHM4dGlPZkdoMEx2QQ?oc=5",
-      "source": "Simply Wall St",
-      "found_by": [
-        "google_firm"
-      ],
-      "queries": [
-        "Standard Chartered"
-      ],
-      "published": "2026-12-24T05:12:45.346000+00:00",
-      "date_method": "jsonld",
-      "dates_found": {
-        "jsonld": "2026-12-24T05:12:45.346000+00:00",
-        "meta": "2026-12-24T05:12:45.346000+00:00",
-        "visible": "2026-12-24T00:00:00+00:00",
-        "rss": "2026-12-24T05:12:45+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 21.6,
-      "snippet": "Standard Chartered (LSE:STAN) Pushes Deeper Into Digital Assets On Undervalued View Simply Wall St",
+      "age_hours": 10.3,
+      "snippet": "Tech wrapped 2026 KLSE Screener",
       "prescore": 5,
       "prescore_reasons": [
         "money_and_settlement: tokenized deposit",
         "generic_tokenization: tokeniz, tokenis",
-        "watched firms: Standard Chartered",
-        "forecast: forecast"
+        "geography: Hong Kong, Singapore, Asia"
       ],
       "status": "kept",
       "also_covered_by": []
     },
     {
-      "title": "HashKey and HKUST Unveil 2027 Digital Asset Outlook Using 480 AI Agents",
-      "url": "https://www.scmp.com/presented/business/banking-finance/topics/hashkey-hkust-2027-ai-outlook/article/3379063/hashkey-and-hkust-unveil-2027-digital-asset-outlook-using-480-ai-agents",
-      "google_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZi1uNS1XOFF5Tm92ZXJVTUdGRmdjOHp6d2ZlQ2dPQUNSSzhMQ2NSU21BazJTZmxTdlpFN0ZaMUVfTVREUTluQVE5YkFRLWRLZ1BQU050OFB3R0FCZEl0VXFLVXNBZ1lSLXdVQWxMTzhqWjJUV3lBaHUyUG9LR0phcVBtNkNPYk9VTDZMVWp0SlZoUEg4aG9KNWxZdThKeGloUUswOFZMSDRMWTRFaHcyUThEUmR5Y1FwWEd2S0NHWHRaQ1pveHVQWmJmX1JySlFfLWppWjJ4UEFpLWt6bXhGZHp3OWhqMEFHZFdGNnNQMWhXSjZGeWJGMU93OHd0UTRFQ2FNNE9rQTN6dU5C?oc=5",
-      "source": "South China Morning Post",
-      "found_by": [
-        "google_firm"
-      ],
-      "queries": [
-        "HashKey"
-      ],
-      "published": "2026-12-23T16:00:09+00:00",
-      "date_method": "jsonld",
-      "dates_found": {
-        "jsonld": "2026-12-23T16:00:09+00:00",
-        "meta": "2026-12-23T16:00:09+00:00",
-        "visible": "2026-12-24T00:00:00+00:00",
-        "rss": "2026-12-23T16:00:09+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 34.8,
-      "snippet": "HashKey and HKUST Unveil 2027 Digital Asset Outlook Using 480 AI Agents South China Morning Post",
-      "prescore": 5,
-      "prescore_reasons": [
-        "generic_tokenization: tokeniz, tokenis",
-        "watched firms: HashKey",
-        "geography: Hong Kong, Asia",
-        "forecast: forecast"
-      ],
-      "status": "kept",
-      "also_covered_by": []
-    },
-    {
-      "title": "Ireland Names BlackRock Ireland and Ripple Executives to Digital Assets Group",
-      "url": "https://www.tokenpost.com/news/regulation/81298",
-      "google_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VY056WkZKbWFLTFVaQkM2eF9WUWI0bmlGQ0I2bHFuU0loV2R0a1NHNUhkRFZnSzE2dWFUQjZBNE1KT2RlOTFrYmE4NHp3cjFzZ2NLSEdoN01ta0E?oc=5",
-      "source": "TOKENPOST",
+      "title": "Crypto Ripple XRP/USD Chart daily",
+      "url": "https://finviz.com/crypto?t=XRPUSD",
+      "google_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5pTnJkREtqSUU5Wl81NHFIMDMxTmV4dW90R1VXM25sWktwWHhfd3VJaUhnOHNJTmpZSjl0a2w2R2tiRmhYNXdtSER3?oc=5",
+      "source": "Finviz",
       "found_by": [
         "google_firm"
       ],
       "queries": [
         "BlackRock",
-        "HSBC"
+        "Franklin Templeton"
       ],
-      "published": "2026-12-23T14:46:41+00:00",
-      "date_method": "jsonld",
+      "published": "2026-12-24T20:08:00+00:00",
+      "date_method": "rss",
       "dates_found": {
-        "jsonld": "2026-12-23T14:46:41+00:00",
-        "meta": "2026-12-23T14:46:41+00:00",
-        "visible": "2026-12-24T00:00:00+00:00",
-        "rss": "2026-12-23T14:46:41+00:00"
+        "rss": "2026-12-24T20:08:00+00:00"
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 36.0,
-      "snippet": "Ireland appoints BlackRock, Ripple and Kraken parent executives to digital asset advisory group PrimeXBT",
+      "age_hours": 78.2,
+      "snippet": "Top Weekly Crypto News: Ripple Joins BlackRock and Barclays in Ireland, China to Expand Bitcoin Mining Crackdown, XRP Ledger Foundation Announces Major Quantum Upgrade TradingView",
       "prescore": 5,
       "prescore_reasons": [
         "generic_tokenization: tokeniz, tokenis",
-        "watched firms: BlackRock, HSBC"
+        "watched firms: Franklin Templeton, BlackRock"
       ],
       "status": "kept",
       "also_covered_by": [
         {
           "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNWMxWURJeWY2SUo1eGp3b2sxMTJIaDdhY0c0Qk1oQWl3anY2eTFOLUdJaTRjaV9NUFUzd01lb2ptN0ktVEM3SEpVUm1qc3VzLWZDNDd3UXlNTFZTb2NXTUxlQkVRek5ubkVlSmROVExGcmZIVGY2MmdXMVpzZll6TWtZc3VKLW9wNDhXLXVUTE0zSFpqNFhKbGNmaG5DMTJXeWNoZVUxSE1RQzBobnZ5RU1XZ21vSVpMMEJPYUZfVW53TTRHN0NRMGN4WVdhM0JPRFJpMTFUUQ?oc=5",
-          "title": "Ripple Joins BlackRock and Barclays on Ireland's New Digital Assets Advisory Group"
-        },
-        {
-          "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hOHp2cXd0a2ltTTFuV09qR2dGYmxtdE51SGs0aDdEdy1zb3ZxNUROSmppdVd3RHc1TDUtNWUtZHdwQTN6RERsV1NHdkxNbExqRXBncmUzV2xYMTFhaHBBaTYxMXVPcmhoZzdJemhkeTdTUTRTN1E?oc=5",
-          "title": "Ireland Taps Ripple, BlackRock, BNY for New Digital Assets Advisory Panel"
-        },
-        {
-          "source": "CryptoNinjas",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWGVsaUxMRF9BeFVkOW8zdGNsMGZkOEQyZVEzRTdlUUszcjdoazZJbmtaY0UxTW9zYzVBbWJvQkluRXd6aC1sU0UzX2ZjMUFUWUxWa3Vobzd5ZnZQa3ptR3Rzd1hyMjVXS1JoeDJBVEctX05jZmY1SnpVbVd6dnY3X3YybWJFTnZ2LVYyaHhJRV9mQ2VBdjFCNkRhdDN1UU15cDVLT0tSQlRjU2dyQVpqVXg1Y2FoTjTSAbcBQVVfeXFMTVhlbGlMTERfQXhVZDlvM3RjbDBmZDhEMmVRM0U3ZVFLM3I3aGs2SW5rWmNFMU1vc2M1QW1ib0JJbkV3emgtbFNFM19mYzFBVFlMVmt1aG83eWZ2UGt6bUd0c3dYcjI1V0tSaHgyQVRHLV9OY2ZmNUp6VW1XenZ2N192Mm1iRU52di1WMmh4SUVfZkNlQXYxQjZEYXQzdVFNeXA1S09LUkJUY1NnckFaalV4NWNhaE40?oc=5",
-          "title": "Ireland Chooses Ripple, BlackRock and Kraken for Its Digital Assets Industry Group"
-        },
-        {
-          "source": "PrimeXBT",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYUs4Yk41X0p2ZjlfUWpRN2Q5dkNxQXJ1WGhLaWV4c0ppSkJwMGVxd0xaU3R2QWxxX2hZVDFEVFdzcEpLOWRqVkhkNXZwOG52SHF4ek1HU3pZTDVDb0pzMTRYU3B3R25ZbHdBaTkwekI5TDlvSVNoVllidFpIaFhiaXFCZUQzbUlZOU90VGJDUnlOeXBvMDh1cEs1UjI0eFRwWE5qQlFUZlJ2QQ?oc=5",
-          "title": "Ireland appoints BlackRock, Ripple and Kraken parent executives to digital asset advisory group"
-        },
-        {
-          "source": "Crypto News",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzYkFZLWJ0aG5HaU81TUpJbHhSM2g0b0NTdFpVZUlLcU5qYmo2d1JnQWRIUEk5aDg3UXp6dWN4VTdzSEVPU2IxUFlWYjNaU0M5ZUxjOWJ3NUhOUFBpZUtVTURJMENTY05RSXc?oc=5",
-          "title": "Ireland taps BlackRock, Ripple and Kraken’s parent for digital asset advice"
-        },
-        {
-          "source": "Blockonomi",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakRmTGlZZmtXSTM5UmViVUp0b1JUd3VfWDRZeUdzY2NPaWp1WTdSX1FhZkwtLUVEb1YwYmNmQ0p0Z1hrWG9ZVndoSzk4eXg0TGZEdXBuaERDY2plRndFNE5wNmpza2ZPYlQxMkVsT1Q1ek05dkx0V21YM0xXcEF6MWlKMWtMZ3k4VFJFckFYVFhfdXkzdmxlN3pDUDM2Z3R2cGZUWkg4MFF4Zw?oc=5",
-          "title": "Ripple, Kraken, and BlackRock Executives Join Ireland’s Digital Assets Advisory Group"
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOeFotd3FVMk1Wc1FMODNLSWZLU0tHdFN1TS1aVzZJdWRzdXd2bVVHNzROUDdnb3dvUk5BY2lOa2NrUVcxSVhlbnAzVmxIY0E3NEkyZzMyVk45UXZTbkF3SG1zRXpmSHkzRE9OYVU3M2hXTzc4enJld3FsMXNzaXF0QkpNdmxjZDVkbGlmTTNIRDhDbVNNdGt3VzlyWWRGU2FRT1MwZ0xVWWxlaDJybzBiSjlRcVRKc0xEU1BzdlBUd0dheXZnbV9VQWhVZms1QTRaNlBZbUZKVXRIU2J4bF81WnJ2MnpDTm1GeDBNMjZGZ0RwVEFQeWpkdGZwVFp6MnI2dHJPWWw2a2w5d1RuSFl2WWhuWlhfaXlJSzBiVzF6RmQzcjc5cTdkVVk2MUxCaG04NW5OOERKQkVmd2ctVWRSanBreDI?oc=5",
+          "title": "Top Weekly Crypto News: Ripple Joins BlackRock and Barclays in Ireland, China to Expand Bitcoin Mining Crackdown, XRP Ledger Foundation Announces Major Quantum Upgrade"
         }
       ]
+    },
+    {
+      "title": "Could Stellar’s Growing Adoption Push XLM to $1? Gemini AI Examines the Possibility",
+      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/27/could-stellars-growing-adoption-push-xlm-to-1-gemini-ai-examines-the-possibility/",
+      "google_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObGh5QVFUZmh5dUNZdzlhWGZyWEoyczN0UE1hSXNWbXVQd09RYXlESDktRHBUeDhNa2FySDREX3VnaTQ3TnJ6YVFjYV9vOWQ2dGxMbHdfcFV1c2J2UmJSSmNLTXVKLWdLMGlLQVBOVzhRdnRxZTZ5OC0wSVIxNlUtOGEwSzNpR21vVHgxeVl2ajJhWW16OVZ6NjZBTDNyZkZRdHc5a25kTHI5MDV4Mm9DMW03M2JoYUI0TTFzMUR0QlMzUTVTYW51bWVmQWtlTVVFN1JoeHlB?oc=5",
+      "source": "24/7 Wall St.",
+      "found_by": [
+        "google_firm"
+      ],
+      "queries": [
+        "Stellar",
+        "Stellar Development Foundation"
+      ],
+      "published": "2026-12-27T15:33:17+00:00",
+      "date_method": "jsonld",
+      "dates_found": {
+        "jsonld": "2026-12-27T15:33:17+00:00",
+        "meta": "2026-12-27T15:33:17+00:00",
+        "visible": "2026-12-27T00:00:00+00:00",
+        "rss": "2026-12-27T15:33:00+00:00",
+        "url": "2026-12-27T00:00:00+00:00"
+      },
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 10.8,
+      "snippet": "Could Stellar’s Growing Adoption Push XLM to $1? Gemini AI Examines the Possibility 24/7 Wall St.",
+      "prescore": 4,
+      "prescore_reasons": [
+        "generic_tokenization: tokeniz, tokenis",
+        "watched firms: Stellar Development Foundation"
+      ],
+      "status": "kept",
+      "also_covered_by": []
+    },
+    {
+      "title": "Top Tokenized ETFs by Market Cap",
+      "url": "https://www.coingecko.com/en/etfs",
+      "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zWFpsQ0xndFBVeFkxakVrWDVZUFpwNmRSdk9jLWQ3WTlUYXhBOWtnTjE1RXhaN0xPMEQyZGFfd1pRVTlYOF9hZg?oc=5",
+      "source": "Coingecko",
+      "found_by": [
+        "google_firm"
+      ],
+      "queries": [
+        "Janus Henderson"
+      ],
+      "published": "2026-12-27T13:19:33+00:00",
+      "date_method": "rss",
+      "dates_found": {
+        "rss": "2026-12-27T13:19:33+00:00"
+      },
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 13.1,
+      "snippet": "Top Tokenized ETFs by Market Cap Coingecko",
+      "prescore": 4,
+      "prescore_reasons": [
+        "funds_and_debt: RWA",
+        "generic_tokenization: tokeniz, tokenis"
+      ],
+      "status": "kept",
+      "also_covered_by": []
+    },
+    {
+      "title": "Stellar declines with tokenized asset expansion in focus as institutions monitor network growth",
+      "url": "https://tradersunion.com/news/cryptocurrency-news/show/4872173-stellar-edges-lower-as-institutional/",
+      "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTTdQa294d3VnNTViVmFKWlZRaEU3eHlrXzBNSnhuamhsWWxGSnVnUDRmSzRGZkhweTVKbWNLd0kwRkhmdkZzaEUzUXVDQ292M0k0cWpiN0ZkdU53dXl6NkhDZ0pxYkVTOFI0dW1BVENKV0NZdjd3S1d2R3FCUGJNOTR2WHhZcVlxaXJtbGpsLW1fUFVDYUhPZDV2bHBCMEhnbHc?oc=5",
+      "source": "Traders Union",
+      "found_by": [
+        "google_firm"
+      ],
+      "queries": [
+        "Stellar"
+      ],
+      "published": "2026-12-26T20:13:28+00:00",
+      "date_method": "rss",
+      "dates_found": {
+        "rss": "2026-12-26T20:13:28+00:00"
+      },
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 30.2,
+      "snippet": "Stellar declines with tokenized asset expansion in focus as institutions monitor network growth Traders Union",
+      "prescore": 4,
+      "prescore_reasons": [
+        "generic_tokenization: tokeniz, tokenis",
+        "watched firms: Stellar"
+      ],
+      "status": "kept",
+      "also_covered_by": []
+    },
+    {
+      "title": "RWA Weekly: U.S. Treasury Issues Final GENIUS Act Rules; Stripe Subsidiary Gets OCC Approval for National Trust Bank",
+      "url": "https://www.tradingview.com/news/binance_news:2e031d787094b:0-rwa-weekly-u-s-treasury-issues-final-genius-act-rules-stripe-subsidiary-gets-occ-approval-for-national-trust-bank/",
+      "google_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQallMeDVaZXBrc2FWMXpiNDlYYVg0dkFvZktHYm1lZk90eGk5TThPVUljbzZpc1d1cFFCal80TlhwTzhRU01Hdmg4STNNWlNIa3ZiVTluVmFzdEZfcGFvOXMwT1ZXMVZSbVd1VFlUMUxoRVBJWnhRaTdPaDVMN1E4RmRRNVVQQ1dlMEVKTkRlajhJRXE5eUNpak8yYXNhRnVLUkx5azJwTVNkVkdyUDBuR3k2U1JlSlBxQ1FWbjFNVzMxUldXbFM5elN1TDR5alh5elh3SUQ2QVg4MXJZaUhUVTVBUGUyTWZRSzItZFpSX19PUjhsN216TFVJV29ONk53MFhJUmQ3dw?oc=5",
+      "source": "TradingView",
+      "found_by": [
+        "google_keywords"
+      ],
+      "queries": [
+        "\"tokenized fund\" OR \"tokenised fund\" OR \"onchain fund\" OR \"tokenized money market\""
+      ],
+      "published": "2026-12-25T09:34:56+00:00",
+      "date_method": "jsonld",
+      "dates_found": {
+        "jsonld": "2026-12-25T09:34:56+00:00",
+        "meta": "2026-12-25T09:34:56+00:00",
+        "rss": "2026-12-25T09:34:56+00:00"
+      },
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 64.8,
+      "snippet": "RWA Weekly: U.S. Treasury Issues Final GENIUS Act Rules; Stripe Subsidiary Gets OCC Approval for National Trust Bank TradingView",
+      "prescore": 4,
+      "prescore_reasons": [
+        "funds_and_debt: tokenized money market fund, RWA",
+        "generic_tokenization: tokeniz, tokenis"
+      ],
+      "status": "kept",
+      "also_covered_by": []
     },
     {
       "title": "Hong Kong, Japan, And Taiwan Launch Live Stablecoin Regimes In 2026",
@@ -962,45 +899,12 @@
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 5.9,
+      "age_hours": 77.5,
       "snippet": "Hong Kong, Japan, And Taiwan Launch Live Stablecoin Regimes In 2026 OneBullEx",
       "prescore": 4,
       "prescore_reasons": [
         "money_and_settlement: stablecoin licence, stablecoin issuer",
         "geography: Hong Kong, HKMA, Asia"
-      ],
-      "status": "kept",
-      "also_covered_by": []
-    },
-    {
-      "title": "Brazil Tokenization Tests Get Central Bank Watchers, 1 on Stellar",
-      "url": "https://cryptonews.net/news/blockchain/33945253/",
-      "google_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMVXlNY281eHlfOHE1Y1RhM0VPb05PS3Nsd2E2cUctVkZvM0VURDNoWkhrRFFzV0E1LUMxRnBXQVFGaklucGhZTXlUS1pxU2NlWFQycEZJYnkzX09h?oc=5",
-      "source": "Cryptonews.net",
-      "found_by": [
-        "google_firm"
-      ],
-      "queries": [
-        "Stellar"
-      ],
-      "published": "2026-12-24T20:48:00+00:00",
-      "date_method": "jsonld",
-      "dates_found": {
-        "jsonld": "2026-12-24T20:48:00+00:00",
-        "meta": "2026-12-24T20:48:00+00:00",
-        "visible": "2027-01-15T00:00:00+00:00",
-        "rss": "2026-12-24T21:20:53+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 6.0,
-      "snippet": "Brazil Tokenization Tests Get Central Bank Watchers, 1 on Stellar Cryptonews.net",
-      "prescore": 4,
-      "prescore_reasons": [
-        "funds_and_debt: tokenized fund",
-        "generic_tokenization: tokeniz, tokenis",
-        "watched firms: Stellar",
-        "noise: airdrop"
       ],
       "status": "kept",
       "also_covered_by": []
@@ -1022,12 +926,12 @@
       "dates_found": {
         "jsonld": "2026-12-24T20:03:31+00:00",
         "meta": "2026-12-24T20:03:31+00:00",
-        "visible": "2026-12-24T00:00:00+00:00",
+        "visible": "2026-12-27T00:00:00+00:00",
         "rss": "2026-12-24T20:03:31+00:00"
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 6.7,
+      "age_hours": 78.3,
       "snippet": "Stellar Trading Volume Lags 2024 Rally After XLM Briefly Trades Above 0.12 USDT TOKENPOST",
       "prescore": 4,
       "prescore_reasons": [
@@ -1057,25 +961,26 @@
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 9.8,
+      "age_hours": 81.4,
       "snippet": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares have […]",
       "prescore": 4,
       "prescore_reasons": [
-        "commodities: tokenized gold",
+        "commodities: tokenized commodity",
         "generic_tokenization: tokeniz, tokenis"
       ],
       "status": "kept",
       "also_covered_by": []
     },
     {
-      "title": "Coinbase sees tokenization, stablecoins and onchain trading driving crypto growth in 2027",
-      "url": "https://www.tradingview.com/news/seekingalpha:e2627216f094b:0-coinbase-sees-tokenization-stablecoins-and-onchain-trading-driving-crypto-growth-in-2027/",
-      "google_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUU1rcTI4eWtycGFwTmh0RFN5SU1vb1VQV3A5Y0NsZFhVQmFzREloZlRhenFNUDVXMTRCaks1bXlQbkktWDFBMXZZdDZYTzloZzhWRElnMzVseGVhRjJQTDQ5ZHBpMEZPWUhzcG1oOG1MRmtVM1d0NUk4ZzAxNlo1dk1KQVZ5SkY3cnlZUmU3UHB6eVNGTFljR0FKbkQyTUl6Ul9PU3dtWjNYOG5PaFpiU1VOOV9SZjNqSThvTW9lcVZhb2w1MUVfd0V1MGMwZnBYdXBEenZNSFhQUTRfZDZKclZHRl9vQQ?oc=5",
+      "title": "Coinbase sees tokenization, stablecoins, onchain trading driving crypto growth in 2027",
+      "url": "https://www.tradingview.com/news/seekingalpha:e2627216f094b:0-coinbase-sees-tokenization-stablecoins-onchain-trading-driving-crypto-growth-in-2027/",
+      "google_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQLWFXY3RubXN5VzVQN285SlhVdmRWSVQ4Z2ZEd0tzaUx3MHFiaTFCTVZzR3lIcVhMNExpaHFHU0gtRWpqMy1pWl9tREx5QVZyMnVoZWJScFd4UGVzZmhXclpnSWVES0RJZFk3c1ZpRzNnSzZtcDR1V21iQ3ZrNFBYMkZzRVE2YU4tWWk1M0lCVHpUNEFNLVhVOEQwc2lhaTRweW9obXlYMUNTdWxYVzlRMzd1ZVZQOTRZVmxaR1dyTGlfbEpyYjFlWjRUb2NYVkVDM3dVdV8yQmFsQS11cEk2aw?oc=5",
       "source": "TradingView",
       "found_by": [
         "google_keywords"
       ],
       "queries": [
+        "\"real-world assets\" tokenization Asia",
         "\"tokenized fund\" OR \"tokenised fund\" OR \"onchain fund\" OR \"tokenized money market\""
       ],
       "published": "2026-12-24T14:55:24+00:00",
@@ -1087,8 +992,8 @@
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 11.8,
-      "snippet": "Coinbase sees tokenization, stablecoins and onchain trading driving crypto growth in 2027 TradingView",
+      "age_hours": 83.5,
+      "snippet": "Coinbase sees tokenization, stablecoins, onchain trading driving crypto growth in 2027 TradingView",
       "prescore": 4,
       "prescore_reasons": [
         "funds_and_debt: tokenized money market fund, real-world asset, real world asset",
@@ -1098,209 +1003,58 @@
       "also_covered_by": []
     },
     {
-      "title": "Hong Kong And Singapore Set 2026 Stablecoin Licensing And Reserve Standards",
-      "url": "https://www.onebullex.com/news/articles/hong-kong-and-singapore-set-2026-stablecoin-licensing-and-reserve-standards",
-      "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUklxWDY2RWJaR2R2aUdEck1idmk0NHJGWFAtQVdSeWoxN2NpRzFCVF9JVXR0YlZzRllaRDhlS0hoZlEtblFHb3ZDV2lJbmpOMkhnaE9VOHZIdVZTQ3lha3FzbnJLVGNEVEQtX0tuY1A5aF85R0plcjlQN1pEdmk4WktQM2NsYUw2Um9fSGs5anFOdkZzUkdmNGIyVXc1NkN1WkpScGNUTFZXTmdtMm1FTUZRbkZPdw?oc=5",
-      "source": "OneBullEx",
-      "found_by": [
-        "google_keywords"
-      ],
-      "queries": [
-        "HKMA stablecoin licence OR license"
-      ],
-      "published": "2026-12-24T14:15:46+00:00",
-      "date_method": "jsonld",
-      "dates_found": {
-        "jsonld": "2026-12-24T14:15:46+00:00",
-        "meta": "2026-12-24T14:15:46+00:00",
-        "rss": "2026-12-24T14:15:46+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 12.5,
-      "snippet": "Hong Kong And Singapore Set 2026 Stablecoin Licensing And Reserve Standards OneBullEx",
-      "prescore": 4,
-      "prescore_reasons": [
-        "money_and_settlement: stablecoin issuer",
-        "geography: Hong Kong, HKMA, Singapore"
-      ],
-      "status": "kept",
-      "also_covered_by": []
-    },
-    {
-      "title": "What 695 Enterprise Leaders Prioritized at The CIO Room in 2026 | Deployed",
-      "url": "https://aimmediahouse.com/banking/the-cio-room-2026-what-enterprise-leaders-prioritized",
-      "google_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUnpSSzJnX0dmQzhUcV9JMGd5QkFMbUg0X05EaHUzOVByVE92aExzSVZLUFNtX19GRFAtRmZOR3dnNEF3NjBpcU1GaGlwTlF4VVJEb2xsejVtU1oybGRiN0FLSWFIdG9ZQ3piVFhtT3VldlpQaV9WWmxwbzlidWtTU29TUUFqNEdOMnhncEp3aVI?oc=5",
-      "source": "AIM Media House",
-      "found_by": [
-        "google_keywords"
-      ],
-      "queries": [
-        "\"agentic AI\" bank Hong Kong OR Singapore"
-      ],
-      "published": "2026-12-24T14:00:00+00:00",
-      "date_method": "jsonld",
-      "dates_found": {
-        "jsonld": "2026-12-24T14:00:00+00:00",
-        "meta": "2026-12-24T14:00:00+00:00",
-        "visible": "2026-12-24T00:00:00+00:00",
-        "rss": "2026-12-24T14:00:00+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 12.8,
-      "snippet": "What 695 Enterprise Leaders Prioritized at The CIO Room in 2026 | Deployed AIM Media House",
-      "prescore": 4,
-      "prescore_reasons": [
-        "ai: agentic AI",
-        "geography: Hong Kong, Asia-Pacific, Asia"
-      ],
-      "status": "kept",
-      "also_covered_by": []
-    },
-    {
-      "title": "Chainlink price: SHUAA Capital develops tokenized fund program",
-      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/chainlink-price-shuaa-capital-develops-tokenized-fund-program/70699196",
-      "google_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWFlnQmNmVXhaeHF2ajR0ZmdBX3ZvdGRsd3lEQTB5WWxQcmhEUEc0UkJta2w3V09qazVWZzY3MVZmNVRCallzcVkzdjdZU0lyODhGb0JtcFFzT2pQNE1MQ1ZrZ2FwQXZLMGhObC1LMkl1YlFnalVZWjBYS3pBVDROSTFiUlg3YlVVdDZrcGNlbFE5am9QZzRieVNlUDJwVzlXemhPWXNmTEY0Q0VBbjBnWHFvOGRnYjQwaUNXaC0xY08?oc=5",
-      "source": "AD HOC NEWS",
-      "found_by": [
-        "google_keywords"
-      ],
-      "queries": [
-        "\"tokenized fund\" OR \"tokenised fund\" OR \"onchain fund\" OR \"tokenized money market\""
-      ],
-      "published": "2026-12-24T12:10:13+00:00",
-      "date_method": "jsonld",
-      "dates_found": {
-        "jsonld": "2026-12-24T12:10:13+00:00",
-        "visible": "2026-12-24T00:00:00+00:00",
-        "rss": "2026-12-24T12:10:13+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 14.6,
-      "snippet": "Chainlink price: SHUAA Capital develops tokenized fund program AD HOC NEWS",
-      "prescore": 4,
-      "prescore_reasons": [
-        "funds_and_debt: tokenized fund",
-        "generic_tokenization: tokeniz, tokenis"
-      ],
-      "status": "kept",
-      "also_covered_by": []
-    },
-    {
-      "title": "Injective added tokenized fund products in Dece...",
-      "url": "https://pluang.com/en/news-feed/injective-tambahkan-reksa-dana-tokenisasi-scope-hamilton-lane",
-      "google_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRHlBaXZxWGJsQU8wMUZLd2txOWIwTUtPR3YzRFBKYUhlT2gtd1RPd18tRUQ0QVRZeUlQbzBmdkxnVVRoYmgyamI3bUVBa0V0MlBaVlNiN3RiV2xGR3d6M3puRFh2RzU5VXR1TVFsNkFMRDFjNkJ2Slk4ZE5pSFY4dkpjTDJ2Vm5ObWphTnlkbzd0QV92bUhlcg?oc=5",
-      "source": "Pluang",
-      "found_by": [
-        "google_keywords"
-      ],
-      "queries": [
-        "\"tokenized fund\" OR \"tokenised fund\" OR \"onchain fund\" OR \"tokenized money market\""
-      ],
-      "published": "2026-12-24T08:22:34+00:00",
-      "date_method": "rss",
-      "dates_found": {
-        "rss": "2026-12-24T08:22:34+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 18.4,
-      "snippet": "Injective added tokenized fund products in Dece... Pluang",
-      "prescore": 4,
-      "prescore_reasons": [
-        "funds_and_debt: tokenized fund",
-        "generic_tokenization: tokeniz, tokenis"
-      ],
-      "status": "kept",
-      "also_covered_by": []
-    },
-    {
-      "title": "Could 50,000 Stellar (XLM) Ever Be Worth $100,000?",
-      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/could-50000-stellar-xlm-ever-be-worth-100000/",
-      "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2NiT3R4Ty1XTzU0cnItcDhDRXFQOVpvWVpRdTF0eC00S3YyT1JSbWczblkyT2gyVGNQdUVyRjYxdFZqOW9NdEJvN0lqVGJqQWdQWjRFZ2diNHlsbnB3b0tzRHFfeF9QM2htN1NUYWM4TFk0MlVPQUgyeUFwQl83QU9JSHBPSVY0SlZxWWx1VF9aM0JjcTVucHQ0NVo0MzlqOU1OLVpn?oc=5",
-      "source": "24/7 Wall St.",
+      "title": "Janus Henderson Small-Mid Cap Value Fund's SiteOne Landscape Supply Inc(SITE) Holding History",
+      "url": "https://www.gurufocus.com/guru-portfolio/Janus%20Henderson%20Small-Mid%20Cap%20Value%20Fund/SITE",
+      "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWC1VZXJ4S0lIaHo4RS1EeTZXRTgwRWVaUDFDelF1WWZJbnU1VU9yWWZYVDM0cHo3ck1Jakt5UjdZNm0wQjJoRE9CTGg0NDRaTlliZXg4MENEX09xZExZSHl1YjZPOS1wbnFqZVRMSW5oLUoxa2VVcW9ySkJkbFZQSHNKck9SZmVqclphaEQzdjlpSWxfeVQ5cG16WHI?oc=5",
+      "source": "GuruFocus",
       "found_by": [
         "google_firm"
       ],
       "queries": [
-        "Stellar"
+        "Janus Henderson"
       ],
-      "published": "2026-12-23T23:01:00+00:00",
+      "published": "2026-12-27T09:48:31+00:00",
+      "date_method": "rss",
+      "dates_found": {
+        "rss": "2026-12-27T09:48:31+00:00"
+      },
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 16.6,
+      "snippet": "Janus Henderson Small-Mid Cap Value Fund's SiteOne Landscape Supply Inc(SITE) Holding History GuruFocus",
+      "prescore": 3,
+      "prescore_reasons": [
+        "watched firms: Janus Henderson"
+      ],
+      "status": "kept",
+      "also_covered_by": []
+    },
+    {
+      "title": "Stacks adds institutional custody partners and five new sBTC signers",
+      "url": "https://cryptonews.net/news/bitcoin/33949167/",
+      "google_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90VW9YVXpZNk9tSEFWTTZVU1hQeWhOUWVYaG9ONlROejJvbXk5RTlUSXpBRDlLZ1NLeTV4TGxkalg2cWZTVVJQQi1RYk1UbW9mbXlPZkhIcVI?oc=5",
+      "source": "Cryptonews.net",
+      "found_by": [
+        "google_firm"
+      ],
+      "queries": [
+        "HashKey"
+      ],
+      "published": "2026-12-25T23:54:05+00:00",
       "date_method": "jsonld",
       "dates_found": {
-        "jsonld": "2026-12-23T23:01:00+00:00",
-        "meta": "2026-12-23T23:01:00+00:00",
-        "visible": "2026-12-23T00:00:00+00:00",
-        "rss": "2026-12-23T23:01:00+00:00",
-        "url": "2026-12-23T00:00:00+00:00"
+        "jsonld": "2026-12-25T23:54:05+00:00",
+        "meta": "2026-12-25T23:54:05+00:00",
+        "visible": "2026-12-25T00:00:00+00:00",
+        "rss": "2026-12-26T00:10:04+00:00"
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 27.7,
-      "snippet": "Could 50,000 Stellar (XLM) Ever Be Worth $100,000? 24/7 Wall St.",
-      "prescore": 4,
+      "age_hours": 50.5,
+      "snippet": "Stacks adds institutional custody partners and five new sBTC signers Cryptonews.net",
+      "prescore": 3,
       "prescore_reasons": [
-        "generic_tokenization: tokeniz, tokenis",
-        "watched firms: Stellar Development Foundation"
-      ],
-      "status": "kept",
-      "also_covered_by": []
-    },
-    {
-      "title": "Stellar trading higher amid expanded tokenization and protocol upgrades, with regulatory trends in focus",
-      "url": "https://tradersunion.com/news/cryptocurrency-news/show/4846861-stellar-momentum-with-tokenization-and/",
-      "google_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVVBFekh2VmpfcUkyWW9hYTd3YzNKeDNReUI5N3NFTlAxNDVXb3NxWUVjZzNBb0tJTjNweXlMVGlNZ1JtNWpnamJDWHE5T2N5QVNGLXlUSUdRUXhtSU5GT0dIbDVmVE5qSXFpY2hwempiX0xraDk1amt2Z01DLTZBNWNpam5aQzc4YlRKYVlITG1va3k4RFNYVXdaYThFdk83a1o2Rg?oc=5",
-      "source": "Traders Union",
-      "found_by": [
-        "google_firm"
-      ],
-      "queries": [
-        "Stellar"
-      ],
-      "published": "2026-12-23T18:42:51+00:00",
-      "date_method": "rss",
-      "dates_found": {
-        "rss": "2026-12-23T18:42:51+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 32.1,
-      "snippet": "Stellar trading higher amid expanded tokenization and protocol upgrades, with regulatory trends in focus Traders Union",
-      "prescore": 4,
-      "prescore_reasons": [
-        "generic_tokenization: tokeniz, tokenis",
-        "watched firms: Stellar"
-      ],
-      "status": "kept",
-      "also_covered_by": []
-    },
-    {
-      "title": "Franklin Templeton Closes $175 Million Crown City CLO Fund II to Support Up to $3 Billion in U.S. CLO Issuance",
-      "url": "https://hedgeco.net/news/12/2026/franklin-templeton-closes-175-million-crown-city-clo-fund-ii-to-support-up-to-3-billion-in-us-clo-issuance.html",
-      "google_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWUNMTEtvVkZoMWw5M2ZCSnAzZ19FYVdSejVtU3Brd1k5V05lU09raEpMZS1pRW94eFdVZk1PTF9neWttdXQ2bFk3STcySUwtZWhMRHFnSjJCWVE1OXNmMWdRc0tvR2tNXzBIRGFYa1JUc0pqU09FaV9SLW9rUzhQZVNLWHVRUjVzd1VkWkF2QWV3RkpGU0NUWlJsdXZPdDhPZXVqNGMzZzhhZ19acXFKMzFMcHZGZ0U1TV9nQzRzcWdwUmotQjlVc2FiMWU3bVZBdW9acHdNbVhERFky?oc=5",
-      "source": "HedgeCo.Net",
-      "found_by": [
-        "google_firm"
-      ],
-      "queries": [
-        "Franklin Templeton"
-      ],
-      "published": "2026-12-23T16:03:21+00:00",
-      "date_method": "rss",
-      "dates_found": {
-        "visible": "2026-12-23T00:00:00+00:00",
-        "rss": "2026-12-23T16:03:21+00:00"
-      },
-      "date_verified": true,
-      "date_note": "",
-      "age_hours": 34.7,
-      "snippet": "Franklin Templeton Closes $175 Million Crown City CLO Fund II to Support Up to $3 Billion in U.S. CLO Issuance HedgeCo.Net",
-      "prescore": 4,
-      "prescore_reasons": [
-        "generic_tokenization: tokeniz, tokenis",
-        "watched firms: Franklin Templeton"
+        "watched firms: HashKey"
       ],
       "status": "kept",
       "also_covered_by": []
@@ -1327,7 +1081,7 @@
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 5.9,
+      "age_hours": 77.5,
       "snippet": "Bitcoin News: BTC Rallies 5% Despite $7.7 Billion in Annual ETF Outflows Coinpaper",
       "prescore": 3,
       "prescore_reasons": [
@@ -1337,190 +1091,361 @@
       "also_covered_by": []
     },
     {
-      "title": "Researchers Warn of Quantum Threat to USDT and USDC",
-      "url": "https://forklog.com/en/researchers-warn-of-quantum-threat-to-usdt-and-usdc/",
-      "google_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdmlVSnA3NElTTHRsUXVCdkNyQnQyTUEyVEhSNTBhUzhJd0o1ZkFLdWJ6Ql9IVExWck56ZURfbDhzWF9fSmtuMkxFSDdmeG51b3lQTlVhWG5Fb3RIV2RTSS03RTduRnNweDJZYld3R1VIdW8wVXVmejlWSW4tMnBqYw?oc=5",
-      "source": "ForkLog",
+      "title": "BlackRock Bitcoin ETF Short Interest Surges To All-Time High Of 79.4 Million Shares",
+      "url": "https://www.crowdfundinsider.com/2026/12/332570-blackrock-bitcoin-etf-short-interest-surges-to-all-time-high-of-79-4-million-shares/",
+      "google_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeTh0ck13MXA1aTFpX3dUX0xFcGlvTkR5T1drVU1vRkRhVDZpWWJJVkVXQTRjVUVxNzVUc245OFhOQ2hWSV9kWHNHVm04ckluMXNFWGF1MDB1VDBrM1BZRF9aY2FDRHFzbE1iYTNGdWZscUViN3dUYUlTSTd3dkUyUW5VOTlCaG0xaHFyR205dHJCZ1BESHI1aTRpQkM5S3JHWmRIZElpOHI3NHpfU3JicUo4UGdLSVZDYng4SmN4NU8zQWlYaVFZODM2OG0?oc=5",
+      "source": "Crowdfund Insider",
       "found_by": [
-        "google_keywords"
+        "google_firm"
       ],
       "queries": [
-        "\"tokenized fund\" OR \"tokenised fund\" OR \"onchain fund\" OR \"tokenized money market\""
+        "BlackRock"
       ],
-      "published": "2026-12-24T14:03:59+00:00",
+      "published": "2026-12-27T18:32:47+00:00",
       "date_method": "jsonld",
       "dates_found": {
-        "jsonld": "2026-12-24T14:03:59+00:00",
-        "meta": "2026-12-24T14:03:59+00:00",
-        "rss": "2026-12-24T14:03:59+00:00"
+        "jsonld": "2026-12-27T18:32:47+00:00",
+        "meta": "2026-12-27T18:32:47+00:00",
+        "visible": "2026-12-27T00:00:00+00:00",
+        "rss": "2026-12-27T18:32:47+00:00"
       },
       "date_verified": true,
       "date_note": "",
-      "age_hours": 12.7,
-      "snippet": "Researchers Warn of Quantum Threat to USDT and USDC ForkLog",
-      "prescore": 3,
+      "age_hours": 7.8,
+      "snippet": "BlackRock Bitcoin ETF Short Interest Surges To All-Time High Of 79.4 Million Shares Crowdfund Insider",
+      "prescore": 2,
       "prescore_reasons": [
-        "funds_and_debt: tokenized fund",
-        "generic_tokenization: tokeniz, tokenis",
-        "watched firms: BlackRock",
-        "noise: technical analysis",
-        "forecast: forecast"
+        "geography: Asia"
       ],
       "status": "kept",
       "also_covered_by": []
-    }
-  ],
-  "unverified": [
-    {
-      "title": "Tokenization’s breakout year? RWA milestones of 2026",
-      "url": "https://coingeek.com/tokenization-breakout-year-rwa-milestones-of-2026/",
-      "google_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5RTlTTXFaVXpyWDlZcnlRUTdfMHlWM09SWDRsUkpGeGVHN3ZOMjJ3RnZMRDFtWnlaZ3RTX1JlZUtxMlNLVGlsWVBKcWtzUEZRN2NQM2hldk1JX3dDZTlySFhQRTR4dVVsVERRMmlnS3hDNDlMU0dRLWp3UQ?oc=5",
-      "source": "CoinGeek",
-      "found_by": [
-        "google_firm"
-      ],
-      "queries": [
-        "BlackRock"
-      ],
-      "published": "2025-09-10T00:00:00+00:00",
-      "date_method": "jsonld",
-      "dates_found": {
-        "jsonld": "2025-09-10T00:00:00+00:00",
-        "meta": "2026-12-24T12:00:00+00:00",
-        "visible": "2026-12-24T00:00:00+00:00",
-        "rss": "2026-12-24T12:00:00+00:00"
-      },
-      "date_verified": false,
-      "date_note": "jsonld=2025-09-10 vs meta=2026-12-24",
-      "age_hours": 11306.8,
-      "snippet": "Tokenization’s breakout year? RWA milestones of 2026 CoinGeek",
-      "prescore": 9,
-      "prescore_reasons": [
-        "funds_and_debt: tokenized fund, tokenized money market fund, real-world asset",
-        "money_and_settlement: stablecoin issuer",
-        "generic_tokenization: tokeniz, tokenis",
-        "watched firms: BlackRock"
-      ],
-      "status": "unverified",
-      "also_covered_by": []
     },
     {
-      "title": "BlackRock, VanEck Solana Tokenized Funds Earn Top AAA Rating in Risk Assessment",
-      "url": "https://finance.biggo.com/news/af8e6ca8-da8d-4ffa-8390-9017ccc1c248",
-      "google_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mR0ZvbTZoWXhPUmtZeGNleDBpc09IeW9vUk8yVzhja3Z2UEY4MVlmd3JiaXgzZ2JseVVNbEh1eVhFZzhYZGlvZjQ5UXRtZGVheVJ1X2dxV0RfbTNrd3RSZXRzZ0xBUUNycUI0a2F3QS1JX0d2Qmc?oc=5",
-      "source": "BigGo Finance",
-      "found_by": [
-        "google_firm"
-      ],
-      "queries": [
-        "BlackRock"
-      ],
-      "published": "2026-12-21T20:05:13+00:00",
-      "date_method": "jsonld",
-      "dates_found": {
-        "jsonld": "2026-12-21T20:05:13+00:00",
-        "meta": "2026-12-21T20:05:13+00:00",
-        "rss": "2026-12-24T11:59:51+00:00"
-      },
-      "date_verified": false,
-      "date_note": "jsonld=2026-12-21 vs rss=2026-12-24",
-      "age_hours": 78.7,
-      "snippet": "BlackRock, VanEck Solana Tokenized Funds Earn Top AAA Rating in Risk Assessment BigGo Finance",
-      "prescore": 7,
-      "prescore_reasons": [
-        "funds_and_debt: tokenized fund, real-world asset, real world asset",
-        "generic_tokenization: tokeniz, tokenis",
-        "watched firms: BlackRock"
-      ],
-      "status": "unverified",
-      "also_covered_by": []
-    },
-    {
-      "title": "Sell XLM (Stellar): Cash Out to a Bank or Card",
-      "url": "https://www.bitcoin.com/sell/xlm/",
-      "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ySTBFQThwY0E1R3liNEoyTXRVQmNmN1JDdERwYkl1Z1k2dGpWQU11Z0FPU1NFTGNqVWZQV3hJcFdhdDBMRVptTg?oc=5",
-      "source": "Bitcoin.com",
+      "title": "ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP",
+      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/27/chatgpt-identifies-the-cryptocurrency-that-could-pose-the-biggest-threat-to-xrp/",
+      "google_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdmxHbVVKWHNyVVloVTYtWGpSdlNXMXRQd0VSM2ZRcnZVazkwR25wMFR1OFhOMWM1dGkyb1JKZ3pfRk5vNWpKWGlRNGV6TnlwLXIwV3Bfd3FTRzVRaHdoLWt0bE5MWXZreEZJLWFPNU9Fc3BPQ09xWnpQV1ZsNU1QcF92bVVTS2pReXNyS3lxZG5aTlEycVI0b1FpV3VYcHpmRjluQVNXcUJ5QTZlN0VEWTdrbkFMbVdCOHpsdXJRVWNrVFByeGw1Um42MmdGemYwUGFiNg?oc=5",
+      "source": "24/7 Wall St.",
       "found_by": [
         "google_firm"
       ],
       "queries": [
         "Stellar"
       ],
-      "published": "2026-07-29T04:05:12.932000+00:00",
+      "published": "2026-12-27T16:07:54+00:00",
       "date_method": "jsonld",
       "dates_found": {
-        "jsonld": "2026-07-29T04:05:12.932000+00:00",
-        "meta": "2026-12-23T16:58:52+00:00",
-        "rss": "2026-12-23T08:30:00+00:00"
+        "jsonld": "2026-12-27T16:07:54+00:00",
+        "meta": "2026-12-27T16:07:54+00:00",
+        "visible": "2026-12-27T00:00:00+00:00",
+        "rss": "2026-12-27T16:07:00+00:00",
+        "url": "2026-12-27T00:00:00+00:00"
       },
-      "date_verified": false,
-      "date_note": "jsonld=2026-07-29 vs meta=2026-12-23",
-      "age_hours": 3574.7,
-      "snippet": "Sell XLM (Stellar): Cash Out to a Bank or Card Bitcoin.com",
-      "prescore": 3,
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 10.2,
+      "snippet": "ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP 24/7 Wall St.",
+      "prescore": 1,
       "prescore_reasons": [
-        "watched firms: Stellar Development Foundation"
+        "generic_tokenization: tokeniz, tokenis"
       ],
-      "status": "unverified",
+      "status": "kept",
       "also_covered_by": []
     },
     {
-      "title": "Decrypt: AI, Bitcoin, Culture, Gaming, and Crypto News",
-      "url": "https://decrypt.co/?pinned=354713&title=habitat-3-by-meta-is-an-ai-simulator-for-human-robot-living",
-      "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmdtd2cwMGZWbWhiOW1OVVBJejVQTHRSRzJiT2w0Q0lVdEczMzlBNlZwci1YaFZHcU9KUTdtcFJUNm4xM0FTX2dtbDNhU3hTdWpmaFl4YU5rNk5NN1Y0aktpNURDeUxERlRxZkw2SGt4ZFVkWUhvWlgyOVV0eC1fVnczM0dhN01CeGNTQVJtYXFKeDY0ZEFEWWN2LWZxc1E4?oc=5",
-      "source": "Decrypt",
+      "title": "Digital Assets News – Crypto, Stablecoins & Tokenisation",
+      "url": "https://ffnews.com/digital-assets",
+      "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zRVRYQUlQWlRhZi1CQ0pWallTbHhXalp1eEpVYVJ0RnU5dDgwbVVrS1R0YWthaXM0N1hhc3RpTEstNFljZUZPSQ?oc=5",
+      "source": "FF News",
+      "found_by": [
+        "google_firm",
+        "google_keywords"
+      ],
+      "queries": [
+        "\"agentic AI\" bank Hong Kong OR Singapore",
+        "\"tokenized deposits\" OR \"tokenised deposits\" OR \"Project Ensemble\" OR EnsembleTX",
+        "Ant",
+        "Franklin Templeton",
+        "HashKey"
+      ],
+      "published": "2026-12-27T02:48:39+00:00",
+      "date_method": "rss",
+      "dates_found": {
+        "rss": "2026-12-27T02:48:39+00:00"
+      },
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 23.6,
+      "snippet": "Digital Assets News – Crypto, Stablecoins & Tokenisation FF News",
+      "prescore": 1,
+      "prescore_reasons": [
+        "generic_tokenization: tokeniz, tokenis"
+      ],
+      "status": "kept",
+      "also_covered_by": []
+    },
+    {
+      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+      "google_url": "",
+      "source": "The Block",
+      "found_by": [
+        "rss"
+      ],
+      "queries": [],
+      "published": "2026-12-25T19:01:02+00:00",
+      "date_method": "jsonld",
+      "dates_found": {
+        "jsonld": "2026-12-25T19:01:02+00:00",
+        "meta": "2026-12-25T19:00:00+00:00",
+        "visible": "2026-12-25T00:00:00+00:00",
+        "rss": "2026-12-25T19:01:02+00:00",
+        "url": "2026-12-25T00:00:00+00:00"
+      },
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 55.4,
+      "snippet": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
+      "prescore": 1,
+      "prescore_reasons": [
+        "generic_tokenization: tokeniz, tokenis",
+        "watched firms: BlackRock",
+        "noise: airdrop"
+      ],
+      "status": "kept",
+      "also_covered_by": []
+    },
+    {
+      "title": "Binance, KGI Financial and BNB Chain signed an exploratory pact on tokenisation and digital-asset services.",
+      "url": "https://pluang.com/en/news-feed/binance-kgi-financial-bnb-chain-sepakati-tokenisasi-aset-nyata",
+      "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDRzWTRuX0E3VDVNTXJvMVY1RzY3NjNxaTVpaUZXNHJzck1OVUdFQXRuV0J6QTRZdm90VWZvRzBOZDFmOW90RHR4RkE5QWJWMWZMZUtrSXdjQWVHMlBKTTFNdXZ2Yk9fRk1FSllXQjdvcVg3SU0tX2JZaFBVZTFWa1MtLUNzUmlLYXFlNXpkMlBkQWtuMVlrV25R?oc=5",
+      "source": "Pluang",
       "found_by": [
         "google_firm"
       ],
       "queries": [
-        "Janus Henderson"
+        "Franklin Templeton"
       ],
-      "published": "2018-12-25T00:00:00+00:00",
-      "date_method": "jsonld",
+      "published": "2026-12-25T18:58:59+00:00",
+      "date_method": "rss",
       "dates_found": {
-        "jsonld": "2018-12-25T00:00:00+00:00",
-        "meta": "2026-12-24T18:01:03+00:00",
-        "visible": "2026-12-24T00:00:00+00:00",
-        "rss": "2026-12-23T12:30:55+00:00"
+        "rss": "2026-12-25T18:58:59+00:00"
       },
-      "date_verified": false,
-      "date_note": "jsonld=2018-12-25 vs meta=2026-12-24",
-      "age_hours": 70130.8,
-      "snippet": "Decrypt: AI, Bitcoin, Culture, Gaming, and Crypto News Decrypt",
-      "prescore": 3,
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 55.4,
+      "snippet": "Binance, KGI Financial and BNB Chain signed an exploratory pact on tokenisation and digital-asset services. Pluang",
+      "prescore": 1,
       "prescore_reasons": [
-        "funds_and_debt: tokenized fund",
-        "generic_tokenization: tokeniz, tokenis",
-        "forecast: forecast"
+        "generic_tokenization: tokeniz, tokenis"
       ],
-      "status": "unverified",
+      "status": "kept",
       "also_covered_by": []
     },
     {
-      "title": "2027 Startup Outlook: Bae HQ x HSBC Innovation Banking x CMS equIP",
-      "url": "https://superpowerdaily.com/events/2027-startup-outlook-bae-hq-x-hsbc-innovation-banking-x-cms-equip-80166718-d7ee-424c-99ca-bce129a23796",
-      "google_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd3ppMEpaTDBtNVJEb1Z5a25FQWk0dG1leVg2Wk5MaFh3U3JVaFh3cUxDeHVXTUVPTm9LcDhCUDYzYlZjUUNzVzREcHpKcHZ0a0Q5a3JOMF9IWHdQb0laa1ZlclRZeWQ1djZZM1psYVVaUkR3eXM4aWdyVEhQVmNydmN6QU5CZUd0cENYZ2dLTDFmU0kxaVR3bVk5a3VaSk9iNUd5NU9MRjRjUDN0c0o1YmtjdXRQcEFUSEZEM2NfMFNXcDV5TjlwZjhXMF9aeVZodkZz?oc=5",
-      "source": "Superpower Daily",
+      "title": "Will Stellar see sentiment shift as stablecoin expansion and network activity reshape the ecosystem?",
+      "url": "https://tradersunion.com/news/cryptocurrency-news/show/4876786-stellar-down-as-stablecoin-growth/",
+      "google_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTGVzQWJuX0FpQTl5VlctZlFyclRGOXRTZ3JYRFhNajNiWTNKQl93d0pjSmJaRk9nVWhFc1UyTUpmQlctd08zUU96T3BsendkR1AydHU4dUxZMk1EUnNoWFpFM0JjWWZFa2JTSFVsUE9VbzlkaWwzaGJySHEzcHFaWFkteG9NVXJSZEtEWmIxUk0zdWhXNGlHT3JmamRwZw?oc=5",
+      "source": "Traders Union",
+      "found_by": [
+        "google_firm"
+      ],
+      "queries": [
+        "Stellar"
+      ],
+      "published": "2026-12-27T19:10:31+00:00",
+      "date_method": "rss",
+      "dates_found": {
+        "rss": "2026-12-27T19:10:31+00:00"
+      },
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 7.2,
+      "snippet": "Will Stellar see sentiment shift as stablecoin expansion and network activity reshape the ecosystem? Traders Union",
+      "prescore": 0,
+      "prescore_reasons": [],
+      "status": "kept",
+      "also_covered_by": []
+    },
+    {
+      "title": "Bitcoin ETF Inflows Leave US Funds Up $7.6 Million for Holiday Week",
+      "url": "https://www.tokenpost.com/news/investing/82713",
+      "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91R3RCRXRkLThnQzBPajJTQ0VjMUtjbFJDSHlyeDZEbU8wSVlRYjNiTm1jeEpKUnR1Q2hncmxKTmVkbnZmTnRfTGtINVk5Mk1FR2l6NUdyc3lIUQ?oc=5",
+      "source": "TOKENPOST",
+      "found_by": [
+        "google_firm"
+      ],
+      "queries": [
+        "BlackRock"
+      ],
+      "published": "2026-12-27T17:46:48+00:00",
+      "date_method": "jsonld",
+      "dates_found": {
+        "jsonld": "2026-12-27T17:46:48+00:00",
+        "meta": "2026-12-27T17:46:48+00:00",
+        "visible": "2026-12-27T00:00:00+00:00",
+        "rss": "2026-12-27T17:46:48+00:00"
+      },
+      "date_verified": true,
+      "date_note": "",
+      "age_hours": 8.6,
+      "snippet": "Bitcoin ETF Inflows Leave US Funds Up $7.6 Million for Holiday Week TOKENPOST",
+      "prescore": 0,
+      "prescore_reasons": [],
+      "status": "kept",
+      "also_covered_by": []
+    }
+  ],
+  "unverified": [
+    {
+      "title": "SEBI Tokenised Corporate Bonds Pilot Targets Mid-2027 Finish",
+      "url": "https://bfsi.eletsonline.com/sebi-tokenised-corporate-bonds-pilot/",
+      "google_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nZzltVDBQWm01cjZpQlZyNkN5ajZJOTlOdzNmSE96d25kLXFCa19xZ0hjMVdNQWZhWlRHQ2FKTE90ci1zaEZRbHdLY0FubHRJV0hDci1OREZ2U3QwRmphUGwwR09tUFNRdlhPZTRtT2pTclF0?oc=5",
+      "source": "Elets BFSI",
       "found_by": [
         "google_firm"
       ],
       "queries": [
         "HSBC"
       ],
-      "published": "2027-01-21T18:00:00+00:00",
-      "date_method": "meta",
+      "published": "2026-12-24T05:07:53+00:00",
+      "date_method": "jsonld",
       "dates_found": {
-        "meta": "2027-01-21T18:00:00+00:00",
-        "rss": "2026-12-23T23:36:37+00:00"
+        "jsonld": "2026-12-24T05:07:53+00:00",
+        "meta": "2026-12-24T05:07:53+00:00",
+        "visible": "2026-12-24T00:00:00+00:00",
+        "rss": "2026-12-25T08:00:00+00:00"
       },
       "date_verified": false,
-      "date_note": "meta=2027-01-21 vs rss=2026-12-23",
-      "age_hours": -663.2,
-      "snippet": "2027 Startup Outlook: Bae HQ x HSBC Innovation Banking x CMS equIP Superpower Daily",
+      "date_note": "jsonld=2026-12-24 vs rss=2026-12-25",
+      "age_hours": 93.2,
+      "snippet": "SEBI Tokenised Corporate Bonds Pilot Targets Mid-2027 Finish Elets BFSI",
+      "prescore": 4,
+      "prescore_reasons": [
+        "funds_and_debt: tokenized bond",
+        "generic_tokenization: tokeniz, tokenis"
+      ],
+      "status": "unverified",
+      "also_covered_by": []
+    },
+    {
+      "title": "Blockchain payments: from exploration to implementation",
+      "url": "https://www.ey.com/en_ch/insights/financial-services/seven-signals-shaping-the-next-phase-of-blockchain-payments",
+      "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRjVhejVUUTUzSjJKdFdGeUFNcGdwV3o2ekxSUmp2Y1RUbWRmLWFyc05obndqYjV4RUZVeDdFaDdwaWFsQlUwT0hLUS1Rc0NZX3FlSmtaQ3N5ZWl1MzlmX3lkT3R4X1c5Q294b1FGTTBzcG5xWnZMdDc5ZW1WOXJkZ0tJRWsxTW53Z1k2Zk03MFQzNVVCTWZ6c2J4aXA2ZXAtd0d4RUdFejZraGpVY2dFa093?oc=5",
+      "source": "EY",
+      "found_by": [
+        "google_keywords"
+      ],
+      "queries": [
+        "\"tokenized deposits\" OR \"tokenised deposits\" OR \"Project Ensemble\" OR EnsembleTX"
+      ],
+      "published": "2026-10-22T20:25:15+00:00",
+      "date_method": "jsonld",
+      "dates_found": {
+        "jsonld": "2026-10-22T20:25:15+00:00",
+        "rss": "2026-12-26T06:48:20+00:00"
+      },
+      "date_verified": false,
+      "date_note": "jsonld=2026-10-22 vs rss=2026-12-26",
+      "age_hours": 1590.0,
+      "snippet": "Blockchain payments: from exploration to implementation EY",
+      "prescore": 3,
+      "prescore_reasons": [
+        "money_and_settlement: tokenized deposit",
+        "generic_tokenization: tokeniz, tokenis"
+      ],
+      "status": "unverified",
+      "also_covered_by": []
+    },
+    {
+      "title": "Regulators Demand Clarity on Asset Control, Says Stellar",
+      "url": "https://cryptonews.net/news/legal/33953616/",
+      "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IQ0VFV1FDYVZ2ZVJzZUhISWpKazA3NzRqMUg0XzczSmlyWVBHdUJBUDFpemVVM1RaVnUwVzNpaXBCellaSG5FTWZJX0VtczZ0UjhHZzdn?oc=5",
+      "source": "Cryptonews.net",
+      "found_by": [
+        "google_firm"
+      ],
+      "queries": [
+        "Stellar",
+        "Stellar Development Foundation"
+      ],
+      "published": "2026-12-27T22:59:00+00:00",
+      "date_method": "jsonld",
+      "dates_found": {
+        "jsonld": "2026-12-27T22:59:00+00:00",
+        "meta": "2026-12-27T22:59:00+00:00",
+        "rss": "2026-12-24T23:19:17+00:00"
+      },
+      "date_verified": false,
+      "date_note": "jsonld=2026-12-27 vs rss=2026-12-24",
+      "age_hours": 3.4,
+      "snippet": "Regulators Demand Clarity on Asset Control, Says Stellar Cryptonews.net",
+      "prescore": 3,
+      "prescore_reasons": [
+        "watched firms: Stellar Development Foundation"
+      ],
+      "status": "unverified",
+      "also_covered_by": [
+        {
+          "source": "Coinfomania",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU3ZJbEIyVXlEdmI3TVhxUkFULW5XS3R2Um5TS3ZsX0tJX3UyNHhzUVg4TDNsZnRIU1F6Y1VCLThXUjF2SWIwUWVuRnB2Wm03eUQxQV9INTdqYTE3am92Sld2TEU0MHllVktnMmdZZENMRDYzdWQ5bE1uaGRtMG1GU3JnbnM0Z1k?oc=5",
+          "title": "Regulators Demand Clarity on Asset Control, Says Stellar"
+        }
+      ]
+    },
+    {
+      "title": "FAB becomes first MENA bank to issue Panda bond in China",
+      "url": "https://thefintechtimes.com/banking/fab-becomes-first-mena-bank-issue-panda-bond-china",
+      "google_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMF9sNWFoVE5NYVVnNDJlbVdrVUMtUWU4U3h2OExfRWJ3NWhPVnViSGJVdlVONmx2SDlVUGZwcmlUSWRtTlRuQVVKYk5PckxabE5UZ0xEQll3MzJLb1ItZllFQm5CSWxzUXhlc1ZKNEdJYWxUVXhQWmtFOWlaVWVhRmh4dXl2UnhfenIyZm1GUQ?oc=5",
+      "source": "The Fintech Times",
+      "found_by": [
+        "google_keywords"
+      ],
+      "queries": [
+        "\"agentic AI\" bank Hong Kong OR Singapore"
+      ],
+      "published": "2026-12-25T05:02:02+00:00",
+      "date_method": "jsonld",
+      "dates_found": {
+        "jsonld": "2026-12-25T05:02:02+00:00",
+        "meta": "2026-12-19T05:24:36+00:00",
+        "visible": "2026-12-25T00:00:00+00:00",
+        "rss": "2026-12-25T05:02:02+00:00"
+      },
+      "date_verified": false,
+      "date_note": "jsonld=2026-12-25 vs meta=2026-12-19",
+      "age_hours": 69.3,
+      "snippet": "FAB becomes first MENA bank to issue Panda bond in China The Fintech Times",
       "prescore": 2,
       "prescore_reasons": [
-        "ai: agentic AI"
+        "geography: Hong Kong, Asia"
       ],
+      "status": "unverified",
+      "also_covered_by": []
+    },
+    {
+      "title": "BlackRock IBIT Flashes Golden Cross: What It Signals",
+      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/black-rock-bitcoin-etf-flashes-golden-cross-as-sec-approves-triple-leveraged-bitcoin-ethereum-et-ps/cZDZoSERB1W",
+      "google_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWXl5dVFNbXliTGV1ZTBWMDZJZVVpVWZGSTlURjRqMC1YZ3ZMX2xBcGhVTnZjbFUyQlo5ZjFJNWluaUE2T1VFN1ZSM29BMngtZ1hYMXNIQjZxeVdGbVRhMHBKcHdpWXNpQ09QbW1UV293Snl1eE5HLWRMOE81Sy1OT0Qtam83by1UUV9YNl85eDhHYXVVNVpKVUt5UGJRcjhKN1F2Q2FNdmdDcnM0dFo3NjhBTWQ3VkZqeGdNWVc3eHhabFFudTRUZlo2N2w2ZGhkZTJpTVlROC1MR2FLY1hMbDE1WmNIcUprSWkxOHJ3Z0NZRlNFQ1ZuM1BaaDdlLUth?oc=5",
+      "source": "Stocktwits",
+      "found_by": [
+        "google_firm"
+      ],
+      "queries": [
+        "BlackRock"
+      ],
+      "published": "2026-10-03T16:59:56+00:00",
+      "date_method": "jsonld",
+      "dates_found": {
+        "jsonld": "2026-10-03T16:59:56+00:00",
+        "visible": "2026-10-03T00:00:00+00:00",
+        "rss": "2026-12-26T14:43:45+00:00"
+      },
+      "date_verified": false,
+      "date_note": "jsonld=2026-10-03 vs rss=2026-12-26",
+      "age_hours": 2049.4,
+      "snippet": "BlackRock IBIT Flashes Golden Cross: What It Signals Stocktwits",
+      "prescore": 0,
+      "prescore_reasons": [],
       "status": "unverified",
       "also_covered_by": []
     }
@@ -1562,7 +1487,7 @@
       "source": "HKSAR Government press releases (all bureaus, incl. FSTB, InvestHK)",
       "url": "https://www.info.gov.hk/gia/rss/general_en.xml",
       "status": "ok",
-      "entries": 100,
+      "entries": 90,
       "on_topic": 0,
       "error": ""
     },
@@ -1603,7 +1528,7 @@
       "url": "https://feeds.feedburner.com/CoinDesk",
       "status": "ok",
       "entries": 15,
-      "on_topic": 1,
+      "on_topic": 0,
       "error": ""
     },
     {
@@ -1611,7 +1536,7 @@
       "url": "https://www.theblock.co/rss.xml",
       "status": "ok",
       "entries": 19,
-      "on_topic": 3,
+      "on_topic": 4,
       "error": ""
     },
     {
@@ -1632,31 +1557,31 @@
     },
     {
       "source": "Google News [US]: \"tokenized fund\" OR \"tokenised fund\" OR \"onchain fund\" OR \"tokenized money market\"",
-      "url": "https://news.google.com/rss/search?q=%22tokenized%20fund%22%20OR%20%22tokenised%20fund%22%20OR%20%22onchain%20fund%22%20OR%20%22tokenized%20money%20market%22%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "error",
-      "entries": 0,
-      "on_topic": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22tokenized%20fund%22%20OR%20%22tokenised%20fund%22%20OR%20%22onchain%20fund%22%20OR%20%22tokenized%20mone"
+      "url": "https://news.google.com/rss/search?q=%22tokenized%20fund%22%20OR%20%22tokenised%20fund%22%20OR%20%22onchain%20fund%22%20OR%20%22tokenized%20money%20market%22%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "entries": 11,
+      "on_topic": 11,
+      "error": ""
     },
     {
       "source": "Google News [HK]: \"tokenized fund\" OR \"tokenised fund\" OR \"onchain fund\" OR \"tokenized money market\"",
-      "url": "https://news.google.com/rss/search?q=%22tokenized%20fund%22%20OR%20%22tokenised%20fund%22%20OR%20%22onchain%20fund%22%20OR%20%22tokenized%20money%20market%22%20when%3A2d&hl=en-HK&gl=HK&ceid=HK%3Aen",
-      "status": "error",
-      "entries": 0,
-      "on_topic": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22tokenized+fund%22+OR+%22tokenised+fund%22+OR+%22onchain+fund%22+OR+%22tokenized+money+market%22+when:2d&"
+      "url": "https://news.google.com/rss/search?q=%22tokenized%20fund%22%20OR%20%22tokenised%20fund%22%20OR%20%22onchain%20fund%22%20OR%20%22tokenized%20money%20market%22%20when%3A4d&hl=en-HK&gl=HK&ceid=HK%3Aen",
+      "status": "ok",
+      "entries": 10,
+      "on_topic": 10,
+      "error": ""
     },
     {
       "source": "Google News [SG]: \"tokenized fund\" OR \"tokenised fund\" OR \"onchain fund\" OR \"tokenized money market\"",
-      "url": "https://news.google.com/rss/search?q=%22tokenized%20fund%22%20OR%20%22tokenised%20fund%22%20OR%20%22onchain%20fund%22%20OR%20%22tokenized%20money%20market%22%20when%3A2d&hl=en-SG&gl=SG&ceid=SG%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22tokenized%20fund%22%20OR%20%22tokenised%20fund%22%20OR%20%22onchain%20fund%22%20OR%20%22tokenized%20money%20market%22%20when%3A4d&hl=en-SG&gl=SG&ceid=SG%3Aen",
       "status": "ok",
-      "entries": 14,
-      "on_topic": 14,
+      "entries": 10,
+      "on_topic": 10,
       "error": ""
     },
     {
       "source": "Google News [US]: \"tokenized bond\" OR \"tokenised bond\" OR \"digital bond\" Hong Kong",
-      "url": "https://news.google.com/rss/search?q=%22tokenized%20bond%22%20OR%20%22tokenised%20bond%22%20OR%20%22digital%20bond%22%20Hong%20Kong%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22tokenized%20bond%22%20OR%20%22tokenised%20bond%22%20OR%20%22digital%20bond%22%20Hong%20Kong%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 0,
       "on_topic": 0,
@@ -1664,7 +1589,7 @@
     },
     {
       "source": "Google News [HK]: \"tokenized bond\" OR \"tokenised bond\" OR \"digital bond\" Hong Kong",
-      "url": "https://news.google.com/rss/search?q=%22tokenized%20bond%22%20OR%20%22tokenised%20bond%22%20OR%20%22digital%20bond%22%20Hong%20Kong%20when%3A2d&hl=en-HK&gl=HK&ceid=HK%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22tokenized%20bond%22%20OR%20%22tokenised%20bond%22%20OR%20%22digital%20bond%22%20Hong%20Kong%20when%3A4d&hl=en-HK&gl=HK&ceid=HK%3Aen",
       "status": "ok",
       "entries": 0,
       "on_topic": 0,
@@ -1672,7 +1597,7 @@
     },
     {
       "source": "Google News [SG]: \"tokenized bond\" OR \"tokenised bond\" OR \"digital bond\" Hong Kong",
-      "url": "https://news.google.com/rss/search?q=%22tokenized%20bond%22%20OR%20%22tokenised%20bond%22%20OR%20%22digital%20bond%22%20Hong%20Kong%20when%3A2d&hl=en-SG&gl=SG&ceid=SG%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22tokenized%20bond%22%20OR%20%22tokenised%20bond%22%20OR%20%22digital%20bond%22%20Hong%20Kong%20when%3A4d&hl=en-SG&gl=SG&ceid=SG%3Aen",
       "status": "ok",
       "entries": 0,
       "on_topic": 0,
@@ -1680,39 +1605,39 @@
     },
     {
       "source": "Google News [US]: \"real-world assets\" tokenization Asia",
-      "url": "https://news.google.com/rss/search?q=%22real-world%20assets%22%20tokenization%20Asia%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22real-world%20assets%22%20tokenization%20Asia%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "entries": 6,
-      "on_topic": 6,
+      "entries": 9,
+      "on_topic": 9,
       "error": ""
     },
     {
       "source": "Google News [HK]: \"real-world assets\" tokenization Asia",
-      "url": "https://news.google.com/rss/search?q=%22real-world%20assets%22%20tokenization%20Asia%20when%3A2d&hl=en-HK&gl=HK&ceid=HK%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22real-world%20assets%22%20tokenization%20Asia%20when%3A4d&hl=en-HK&gl=HK&ceid=HK%3Aen",
       "status": "ok",
-      "entries": 6,
-      "on_topic": 6,
+      "entries": 9,
+      "on_topic": 9,
       "error": ""
     },
     {
       "source": "Google News [SG]: \"real-world assets\" tokenization Asia",
-      "url": "https://news.google.com/rss/search?q=%22real-world%20assets%22%20tokenization%20Asia%20when%3A2d&hl=en-SG&gl=SG&ceid=SG%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22real-world%20assets%22%20tokenization%20Asia%20when%3A4d&hl=en-SG&gl=SG&ceid=SG%3Aen",
       "status": "ok",
-      "entries": 6,
-      "on_topic": 6,
+      "entries": 9,
+      "on_topic": 9,
       "error": ""
     },
     {
       "source": "Google News [US]: \"tokenized gold\" OR \"tokenised gold\" OR \"gold token\" Hong Kong OR Singapore",
-      "url": "https://news.google.com/rss/search?q=%22tokenized%20gold%22%20OR%20%22tokenised%20gold%22%20OR%20%22gold%20token%22%20Hong%20Kong%20OR%20Singapore%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "error",
+      "url": "https://news.google.com/rss/search?q=%22tokenized%20gold%22%20OR%20%22tokenised%20gold%22%20OR%20%22gold%20token%22%20Hong%20Kong%20OR%20Singapore%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
       "entries": 0,
       "on_topic": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22tokenized%20gold%22%20OR%20%22tokenised%20gold%22%20OR%20%22gold%20token%22%20Hong%20Kong%20OR%20Singapo"
+      "error": ""
     },
     {
       "source": "Google News [HK]: \"tokenized gold\" OR \"tokenised gold\" OR \"gold token\" Hong Kong OR Singapore",
-      "url": "https://news.google.com/rss/search?q=%22tokenized%20gold%22%20OR%20%22tokenised%20gold%22%20OR%20%22gold%20token%22%20Hong%20Kong%20OR%20Singapore%20when%3A2d&hl=en-HK&gl=HK&ceid=HK%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22tokenized%20gold%22%20OR%20%22tokenised%20gold%22%20OR%20%22gold%20token%22%20Hong%20Kong%20OR%20Singapore%20when%3A4d&hl=en-HK&gl=HK&ceid=HK%3Aen",
       "status": "ok",
       "entries": 0,
       "on_topic": 0,
@@ -1720,7 +1645,7 @@
     },
     {
       "source": "Google News [SG]: \"tokenized gold\" OR \"tokenised gold\" OR \"gold token\" Hong Kong OR Singapore",
-      "url": "https://news.google.com/rss/search?q=%22tokenized%20gold%22%20OR%20%22tokenised%20gold%22%20OR%20%22gold%20token%22%20Hong%20Kong%20OR%20Singapore%20when%3A2d&hl=en-SG&gl=SG&ceid=SG%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22tokenized%20gold%22%20OR%20%22tokenised%20gold%22%20OR%20%22gold%20token%22%20Hong%20Kong%20OR%20Singapore%20when%3A4d&hl=en-SG&gl=SG&ceid=SG%3Aen",
       "status": "ok",
       "entries": 0,
       "on_topic": 0,
@@ -1728,31 +1653,31 @@
     },
     {
       "source": "Google News [US]: \"tokenized deposits\" OR \"tokenised deposits\" OR \"Project Ensemble\" OR EnsembleTX",
-      "url": "https://news.google.com/rss/search?q=%22tokenized%20deposits%22%20OR%20%22tokenised%20deposits%22%20OR%20%22Project%20Ensemble%22%20OR%20EnsembleTX%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22tokenized%20deposits%22%20OR%20%22tokenised%20deposits%22%20OR%20%22Project%20Ensemble%22%20OR%20EnsembleTX%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "entries": 10,
-      "on_topic": 10,
+      "entries": 5,
+      "on_topic": 5,
       "error": ""
     },
     {
       "source": "Google News [HK]: \"tokenized deposits\" OR \"tokenised deposits\" OR \"Project Ensemble\" OR EnsembleTX",
-      "url": "https://news.google.com/rss/search?q=%22tokenized%20deposits%22%20OR%20%22tokenised%20deposits%22%20OR%20%22Project%20Ensemble%22%20OR%20EnsembleTX%20when%3A2d&hl=en-HK&gl=HK&ceid=HK%3Aen",
-      "status": "error",
-      "entries": 0,
-      "on_topic": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22tokenized+deposits%22+OR+%22tokenised+deposits%22+OR+%22Project+Ensemble%22+OR+EnsembleTX+when:2d&hl=en-"
+      "url": "https://news.google.com/rss/search?q=%22tokenized%20deposits%22%20OR%20%22tokenised%20deposits%22%20OR%20%22Project%20Ensemble%22%20OR%20EnsembleTX%20when%3A4d&hl=en-HK&gl=HK&ceid=HK%3Aen",
+      "status": "ok",
+      "entries": 5,
+      "on_topic": 5,
+      "error": ""
     },
     {
       "source": "Google News [SG]: \"tokenized deposits\" OR \"tokenised deposits\" OR \"Project Ensemble\" OR EnsembleTX",
-      "url": "https://news.google.com/rss/search?q=%22tokenized%20deposits%22%20OR%20%22tokenised%20deposits%22%20OR%20%22Project%20Ensemble%22%20OR%20EnsembleTX%20when%3A2d&hl=en-SG&gl=SG&ceid=SG%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22tokenized%20deposits%22%20OR%20%22tokenised%20deposits%22%20OR%20%22Project%20Ensemble%22%20OR%20EnsembleTX%20when%3A4d&hl=en-SG&gl=SG&ceid=SG%3Aen",
       "status": "ok",
-      "entries": 10,
-      "on_topic": 10,
+      "entries": 5,
+      "on_topic": 5,
       "error": ""
     },
     {
       "source": "Google News [US]: HKMA stablecoin licence OR license",
-      "url": "https://news.google.com/rss/search?q=HKMA%20stablecoin%20licence%20OR%20license%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=HKMA%20stablecoin%20licence%20OR%20license%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 2,
       "on_topic": 2,
@@ -1760,7 +1685,7 @@
     },
     {
       "source": "Google News [HK]: HKMA stablecoin licence OR license",
-      "url": "https://news.google.com/rss/search?q=HKMA%20stablecoin%20licence%20OR%20license%20when%3A2d&hl=en-HK&gl=HK&ceid=HK%3Aen",
+      "url": "https://news.google.com/rss/search?q=HKMA%20stablecoin%20licence%20OR%20license%20when%3A4d&hl=en-HK&gl=HK&ceid=HK%3Aen",
       "status": "ok",
       "entries": 2,
       "on_topic": 2,
@@ -1768,7 +1693,7 @@
     },
     {
       "source": "Google News [SG]: HKMA stablecoin licence OR license",
-      "url": "https://news.google.com/rss/search?q=HKMA%20stablecoin%20licence%20OR%20license%20when%3A2d&hl=en-SG&gl=SG&ceid=SG%3Aen",
+      "url": "https://news.google.com/rss/search?q=HKMA%20stablecoin%20licence%20OR%20license%20when%3A4d&hl=en-SG&gl=SG&ceid=SG%3Aen",
       "status": "ok",
       "entries": 2,
       "on_topic": 2,
@@ -1776,55 +1701,55 @@
     },
     {
       "source": "Google News [US]: \"structured products\" tokenized OR tokenised",
-      "url": "https://news.google.com/rss/search?q=%22structured%20products%22%20tokenized%20OR%20tokenised%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22structured%20products%22%20tokenized%20OR%20tokenised%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "entries": 3,
-      "on_topic": 3,
+      "entries": 1,
+      "on_topic": 1,
       "error": ""
     },
     {
       "source": "Google News [HK]: \"structured products\" tokenized OR tokenised",
-      "url": "https://news.google.com/rss/search?q=%22structured%20products%22%20tokenized%20OR%20tokenised%20when%3A2d&hl=en-HK&gl=HK&ceid=HK%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22structured%20products%22%20tokenized%20OR%20tokenised%20when%3A4d&hl=en-HK&gl=HK&ceid=HK%3Aen",
       "status": "ok",
-      "entries": 3,
-      "on_topic": 3,
+      "entries": 1,
+      "on_topic": 1,
       "error": ""
     },
     {
       "source": "Google News [SG]: \"structured products\" tokenized OR tokenised",
-      "url": "https://news.google.com/rss/search?q=%22structured%20products%22%20tokenized%20OR%20tokenised%20when%3A2d&hl=en-SG&gl=SG&ceid=SG%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22structured%20products%22%20tokenized%20OR%20tokenised%20when%3A4d&hl=en-SG&gl=SG&ceid=SG%3Aen",
       "status": "ok",
-      "entries": 3,
-      "on_topic": 3,
+      "entries": 1,
+      "on_topic": 1,
       "error": ""
     },
     {
       "source": "Google News [US]: \"agentic AI\" bank Hong Kong OR Singapore",
-      "url": "https://news.google.com/rss/search?q=%22agentic%20AI%22%20bank%20Hong%20Kong%20OR%20Singapore%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22agentic%20AI%22%20bank%20Hong%20Kong%20OR%20Singapore%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "entries": 13,
-      "on_topic": 13,
+      "entries": 6,
+      "on_topic": 6,
       "error": ""
     },
     {
       "source": "Google News [HK]: \"agentic AI\" bank Hong Kong OR Singapore",
-      "url": "https://news.google.com/rss/search?q=%22agentic%20AI%22%20bank%20Hong%20Kong%20OR%20Singapore%20when%3A2d&hl=en-HK&gl=HK&ceid=HK%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22agentic%20AI%22%20bank%20Hong%20Kong%20OR%20Singapore%20when%3A4d&hl=en-HK&gl=HK&ceid=HK%3Aen",
       "status": "ok",
-      "entries": 15,
-      "on_topic": 15,
+      "entries": 6,
+      "on_topic": 6,
       "error": ""
     },
     {
       "source": "Google News [SG]: \"agentic AI\" bank Hong Kong OR Singapore",
-      "url": "https://news.google.com/rss/search?q=%22agentic%20AI%22%20bank%20Hong%20Kong%20OR%20Singapore%20when%3A2d&hl=en-SG&gl=SG&ceid=SG%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22agentic%20AI%22%20bank%20Hong%20Kong%20OR%20Singapore%20when%3A4d&hl=en-SG&gl=SG&ceid=SG%3Aen",
       "status": "ok",
-      "entries": 13,
-      "on_topic": 13,
+      "entries": 6,
+      "on_topic": 6,
       "error": ""
     },
     {
       "source": "Google News [US]: \"Project SAGE\" OR \"GenAI sandbox\" HKMA",
-      "url": "https://news.google.com/rss/search?q=%22Project%20SAGE%22%20OR%20%22GenAI%20sandbox%22%20HKMA%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Project%20SAGE%22%20OR%20%22GenAI%20sandbox%22%20HKMA%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 0,
       "on_topic": 0,
@@ -1832,7 +1757,7 @@
     },
     {
       "source": "Google News [HK]: \"Project SAGE\" OR \"GenAI sandbox\" HKMA",
-      "url": "https://news.google.com/rss/search?q=%22Project%20SAGE%22%20OR%20%22GenAI%20sandbox%22%20HKMA%20when%3A2d&hl=en-HK&gl=HK&ceid=HK%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Project%20SAGE%22%20OR%20%22GenAI%20sandbox%22%20HKMA%20when%3A4d&hl=en-HK&gl=HK&ceid=HK%3Aen",
       "status": "ok",
       "entries": 0,
       "on_topic": 0,
@@ -1840,7 +1765,7 @@
     },
     {
       "source": "Google News [SG]: \"Project SAGE\" OR \"GenAI sandbox\" HKMA",
-      "url": "https://news.google.com/rss/search?q=%22Project%20SAGE%22%20OR%20%22GenAI%20sandbox%22%20HKMA%20when%3A2d&hl=en-SG&gl=SG&ceid=SG%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Project%20SAGE%22%20OR%20%22GenAI%20sandbox%22%20HKMA%20when%3A4d&hl=en-SG&gl=SG&ceid=SG%3Aen",
       "status": "ok",
       "entries": 0,
       "on_topic": 0,
@@ -1848,31 +1773,31 @@
     },
     {
       "source": "Google News [US]: \"Loan IQ\" OR \"credit agreement\" AI automation",
-      "url": "https://news.google.com/rss/search?q=%22Loan%20IQ%22%20OR%20%22credit%20agreement%22%20AI%20automation%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Loan%20IQ%22%20OR%20%22credit%20agreement%22%20AI%20automation%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "entries": 1,
-      "on_topic": 1,
+      "entries": 0,
+      "on_topic": 0,
       "error": ""
     },
     {
       "source": "Google News [HK]: \"Loan IQ\" OR \"credit agreement\" AI automation",
-      "url": "https://news.google.com/rss/search?q=%22Loan%20IQ%22%20OR%20%22credit%20agreement%22%20AI%20automation%20when%3A2d&hl=en-HK&gl=HK&ceid=HK%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Loan%20IQ%22%20OR%20%22credit%20agreement%22%20AI%20automation%20when%3A4d&hl=en-HK&gl=HK&ceid=HK%3Aen",
       "status": "ok",
-      "entries": 1,
-      "on_topic": 1,
+      "entries": 0,
+      "on_topic": 0,
       "error": ""
     },
     {
       "source": "Google News [SG]: \"Loan IQ\" OR \"credit agreement\" AI automation",
-      "url": "https://news.google.com/rss/search?q=%22Loan%20IQ%22%20OR%20%22credit%20agreement%22%20AI%20automation%20when%3A2d&hl=en-SG&gl=SG&ceid=SG%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Loan%20IQ%22%20OR%20%22credit%20agreement%22%20AI%20automation%20when%3A4d&hl=en-SG&gl=SG&ceid=SG%3Aen",
       "status": "ok",
-      "entries": 1,
-      "on_topic": 1,
+      "entries": 0,
+      "on_topic": 0,
       "error": ""
     },
     {
       "source": "Google News firm: Marketnode",
-      "url": "https://news.google.com/rss/search?q=%22Marketnode%22%20%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Marketnode%22%20%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 0,
       "on_topic": 0,
@@ -1880,7 +1805,7 @@
     },
     {
       "source": "Google News firm: Finloop",
-      "url": "https://news.google.com/rss/search?q=%22Finloop%22%20%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Finloop%22%20%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 0,
       "on_topic": 0,
@@ -1888,31 +1813,31 @@
     },
     {
       "source": "Google News firm: Stellar Development Foundation",
-      "url": "https://news.google.com/rss/search?q=%22Stellar%20Development%20Foundation%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Stellar%20Development%20Foundation%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "entries": 7,
-      "on_topic": 7,
+      "entries": 8,
+      "on_topic": 8,
       "error": ""
     },
     {
       "source": "Google News firm: Stellar",
-      "url": "https://news.google.com/rss/search?q=%22Stellar%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Stellar%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "entries": 24,
-      "on_topic": 24,
+      "entries": 31,
+      "on_topic": 31,
       "error": ""
     },
     {
       "source": "Google News firm: Centrifuge",
-      "url": "https://news.google.com/rss/search?q=%22Centrifuge%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Centrifuge%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "entries": 7,
-      "on_topic": 7,
+      "entries": 5,
+      "on_topic": 5,
       "error": ""
     },
     {
       "source": "Google News firm: Janus Henderson",
-      "url": "https://news.google.com/rss/search?q=%22Janus%20Henderson%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Janus%20Henderson%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 7,
       "on_topic": 7,
@@ -1920,39 +1845,39 @@
     },
     {
       "source": "Google News firm: Franklin Templeton",
-      "url": "https://news.google.com/rss/search?q=%22Franklin%20Templeton%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Franklin%20Templeton%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "entries": 37,
-      "on_topic": 37,
+      "entries": 25,
+      "on_topic": 25,
       "error": ""
     },
     {
       "source": "Google News firm: BlackRock",
-      "url": "https://news.google.com/rss/search?q=%22BlackRock%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22BlackRock%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "entries": 49,
-      "on_topic": 49,
+      "entries": 52,
+      "on_topic": 52,
       "error": ""
     },
     {
       "source": "Google News firm: HashKey",
-      "url": "https://news.google.com/rss/search?q=%22HashKey%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22HashKey%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
+      "status": "ok",
+      "entries": 2,
+      "on_topic": 2,
+      "error": ""
+    },
+    {
+      "source": "Google News firm: Anchorpoint",
+      "url": "https://news.google.com/rss/search?q=%22Anchorpoint%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 6,
       "on_topic": 6,
       "error": ""
     },
     {
-      "source": "Google News firm: Anchorpoint",
-      "url": "https://news.google.com/rss/search?q=%22Anchorpoint%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "entries": 4,
-      "on_topic": 4,
-      "error": ""
-    },
-    {
       "source": "Google News firm: Lion Global",
-      "url": "https://news.google.com/rss/search?q=%22Lion%20Global%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Lion%20Global%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 0,
       "on_topic": 0,
@@ -1960,7 +1885,7 @@
     },
     {
       "source": "Google News firm: Nammu21",
-      "url": "https://news.google.com/rss/search?q=%22Nammu21%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Nammu21%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 0,
       "on_topic": 0,
@@ -1968,23 +1893,23 @@
     },
     {
       "source": "Google News firm: Finastra",
-      "url": "https://news.google.com/rss/search?q=%22Finastra%22%20%28AI%20OR%20%22Loan%20IQ%22%20OR%20lending%20OR%20loan%20OR%20syndicated%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Finastra%22%20%28AI%20OR%20%22Loan%20IQ%22%20OR%20lending%20OR%20loan%20OR%20syndicated%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "entries": 1,
-      "on_topic": 1,
+      "entries": 0,
+      "on_topic": 0,
       "error": ""
     },
     {
       "source": "Google News firm: HSBC",
-      "url": "https://news.google.com/rss/search?q=%22HSBC%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22HSBC%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "entries": 29,
-      "on_topic": 29,
+      "entries": 24,
+      "on_topic": 24,
       "error": ""
     },
     {
       "source": "Google News firm: Standard Chartered",
-      "url": "https://news.google.com/rss/search?q=%22Standard%20Chartered%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Standard%20Chartered%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 16,
       "on_topic": 16,
@@ -1992,23 +1917,23 @@
     },
     {
       "source": "Google News firm: Ant",
-      "url": "https://news.google.com/rss/search?q=%22Ant%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=%22Ant%22%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20RWA%20OR%20onchain%20OR%20stablecoin%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "entries": 44,
-      "on_topic": 44,
+      "entries": 22,
+      "on_topic": 22,
       "error": ""
     },
     {
       "source": "Google News site: HKMA (fallback)",
-      "url": "https://news.google.com/rss/search?q=site%3Ahkma.gov.hk%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=site%3Ahkma.gov.hk%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "entries": 6,
+      "entries": 12,
       "on_topic": 0,
       "error": ""
     },
     {
       "source": "Google News site: HKSAR Government press releases (fallback)",
-      "url": "https://news.google.com/rss/search?q=site%3Ainfo.gov.hk%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=site%3Ainfo.gov.hk%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 100,
       "on_topic": 0,
@@ -2016,15 +1941,15 @@
     },
     {
       "source": "Google News site: MAS media releases",
-      "url": "https://news.google.com/rss/search?q=site%3Amas.gov.sg%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=site%3Amas.gov.sg%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "entries": 3,
+      "entries": 2,
       "on_topic": 0,
       "error": ""
     },
     {
       "source": "Google News site: Cyberport",
-      "url": "https://news.google.com/rss/search?q=site%3Acyberport.hk%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=site%3Acyberport.hk%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 2,
       "on_topic": 0,
@@ -2032,7 +1957,7 @@
     },
     {
       "source": "Google News site: InvestHK",
-      "url": "https://news.google.com/rss/search?q=site%3Ainvesthk.gov.hk%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=site%3Ainvesthk.gov.hk%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 1,
       "on_topic": 0,
@@ -2040,15 +1965,15 @@
     },
     {
       "source": "Google News site: The Standard (HK)",
-      "url": "https://news.google.com/rss/search?q=site%3Athestandard.com.hk%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=site%3Athestandard.com.hk%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "entries": 38,
+      "entries": 54,
       "on_topic": 0,
       "error": ""
     },
     {
       "source": "Google News site: SCMP (headlines only)",
-      "url": "https://news.google.com/rss/search?q=site%3Ascmp.com%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=site%3Ascmp.com%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 100,
       "on_topic": 0,
@@ -2056,7 +1981,7 @@
     },
     {
       "source": "Google News site: Janus Henderson press",
-      "url": "https://news.google.com/rss/search?q=site%3Ajanushenderson.com%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20onchain%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=site%3Ajanushenderson.com%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20onchain%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 0,
       "on_topic": 0,
@@ -2064,7 +1989,7 @@
     },
     {
       "source": "Google News site: Centrifuge",
-      "url": "https://news.google.com/rss/search?q=site%3Acentrifuge.io%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20onchain%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=site%3Acentrifuge.io%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20onchain%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 0,
       "on_topic": 0,
@@ -2072,7 +1997,7 @@
     },
     {
       "source": "Google News site: Stellar Development Foundation",
-      "url": "https://news.google.com/rss/search?q=site%3Astellar.org%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20onchain%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=site%3Astellar.org%20%28tokenization%20OR%20tokenisation%20OR%20tokenized%20OR%20tokenised%20OR%20onchain%20OR%20blockchain%20OR%20%22digital%20asset%22%29%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 1,
       "on_topic": 0,
@@ -2080,7 +2005,7 @@
     },
     {
       "source": "Google News site: Marketnode",
-      "url": "https://news.google.com/rss/search?q=site%3Amarketnode.com%20when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/search?q=site%3Amarketnode.com%20when%3A4d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "entries": 0,
       "on_topic": 0,
